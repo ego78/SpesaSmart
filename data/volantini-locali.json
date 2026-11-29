@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:10:19.025Z",
+  "generatedAt": "2026-11-29T14:13:28.356Z",
   "familyCode": "FAMIGLIA-EGO78",
   "stores": [
     {
@@ -19,8 +19,8 @@
       "offerScope": "",
       "promotionId": "",
       "offersCount": 213,
-      "lastCheckedAt": "2026-11-28T14:10:19.024Z",
-      "lastSuccessfulUpdateAt": "2026-11-28T14:10:19.024Z"
+      "lastCheckedAt": "2026-11-29T14:13:28.356Z",
+      "lastSuccessfulUpdateAt": "2026-11-29T14:13:28.356Z"
     },
     {
       "familyCode": "FAMIGLIA-EGO78",
@@ -39,7 +39,7 @@
       "offerScope": "",
       "promotionId": "",
       "offersCount": 0,
-      "lastCheckedAt": "2026-11-28T14:10:19.024Z",
+      "lastCheckedAt": "2026-11-29T14:13:28.356Z",
       "lastSuccessfulUpdateAt": null
     },
     {
@@ -58,9 +58,9 @@
       "flyerUrl": "https://www.lidl.it/l/it/volantini/offerte-valide-dal-23-11-la-black-week-che-vale-davvero/ar/0",
       "offerScope": "national-chain",
       "promotionId": "",
-      "offersCount": 668,
-      "lastCheckedAt": "2026-11-28T14:10:19.024Z",
-      "lastSuccessfulUpdateAt": "2026-11-28T14:10:19.024Z"
+      "offersCount": 1037,
+      "lastCheckedAt": "2026-11-29T14:13:28.356Z",
+      "lastSuccessfulUpdateAt": "2026-11-29T14:13:28.356Z"
     }
   ]
 }
