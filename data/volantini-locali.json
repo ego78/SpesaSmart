@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:13:28.356Z",
+  "generatedAt": "2026-11-30T16:52:57.199Z",
   "familyCode": "FAMIGLIA-EGO78",
   "stores": [
     {
@@ -19,8 +19,8 @@
       "offerScope": "",
       "promotionId": "",
       "offersCount": 213,
-      "lastCheckedAt": "2026-11-29T14:13:28.356Z",
-      "lastSuccessfulUpdateAt": "2026-11-29T14:13:28.356Z"
+      "lastCheckedAt": "2026-11-30T16:52:57.199Z",
+      "lastSuccessfulUpdateAt": "2026-11-30T16:52:57.199Z"
     },
     {
       "familyCode": "FAMIGLIA-EGO78",
@@ -39,7 +39,7 @@
       "offerScope": "",
       "promotionId": "",
       "offersCount": 0,
-      "lastCheckedAt": "2026-11-29T14:13:28.356Z",
+      "lastCheckedAt": "2026-11-30T16:52:57.199Z",
       "lastSuccessfulUpdateAt": null
     },
     {
@@ -59,8 +59,8 @@
       "offerScope": "national-chain",
       "promotionId": "",
       "offersCount": 1037,
-      "lastCheckedAt": "2026-11-29T14:13:28.356Z",
-      "lastSuccessfulUpdateAt": "2026-11-29T14:13:28.356Z"
+      "lastCheckedAt": "2026-11-30T16:52:57.199Z",
+      "lastSuccessfulUpdateAt": "2026-11-30T16:52:57.199Z"
     }
   ]
 }
