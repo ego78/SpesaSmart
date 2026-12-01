@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:52:57.182Z",
+  "generatedAt": "2026-12-01T23:48:43.106Z",
   "items": [
     {
       "id": "10 2026|150g",
@@ -932,9 +932,9 @@
       "maxPrice": 4.98
     },
     {
-      "id": "allini prosecco magnum 11 vol|1500ml",
-      "canonicalName": "allini prosecco magnum 11 vol",
-      "canonicalKey": "allini prosecco magnum 11 vol|1500ml",
+      "id": "allini prosecco doc magnum 11 vol|1500ml",
+      "canonicalName": "allini prosecco doc magnum 11 vol",
+      "canonicalKey": "allini prosecco doc magnum 11 vol|1500ml",
       "quantity": {
         "value": 1500,
         "unit": "ml",
@@ -942,7 +942,7 @@
         "multipack": null
       },
       "aliases": [
-        "ALLINI Prosecco Magnum 11% Vol."
+        "ALLINI Prosecco DOC Magnum 11% Vol."
       ],
       "stores": [
         "Lidl"
@@ -1355,26 +1355,6 @@
       "offersCount": 1,
       "minPrice": 2.69,
       "maxPrice": 2.69
-    },
-    {
-      "id": "approfittane livarno ora profumatore ambienti diverse fragranze|500ml",
-      "canonicalName": "approfittane livarno ora profumatore ambienti diverse fragranze",
-      "canonicalKey": "approfittane livarno ora profumatore ambienti diverse fragranze|500ml",
-      "quantity": {
-        "value": 500,
-        "unit": "ml",
-        "label": "500 ml",
-        "multipack": null
-      },
-      "aliases": [
-        "Approfittane LIVARNO ora Profumatore per ambienti In diverse fragranze"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 8.99,
-      "maxPrice": 8.99
     },
     {
       "id": "approfittane ora",
@@ -2182,6 +2162,26 @@
       "maxPrice": 169
     },
     {
+      "id": "austo romagna doc sangiovese appassimento 14 vol|750ml",
+      "canonicalName": "austo romagna doc sangiovese appassimento 14 vol",
+      "canonicalKey": "austo romagna doc sangiovese appassimento 14 vol|750ml",
+      "quantity": {
+        "value": 750,
+        "unit": "ml",
+        "label": "750 ml",
+        "multipack": null
+      },
+      "aliases": [
+        "AUSTO Romagna DOC Sangiovese appassimento 14.5% Vol."
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 6.99,
+      "maxPrice": 6.99
+    },
+    {
       "id": "avvitatore batteria",
       "canonicalName": "avvitatore batteria",
       "canonicalKey": "avvitatore batteria",
@@ -2647,26 +2647,6 @@
       "maxPrice": 7.98
     },
     {
-      "id": "berian fauna toro roble 14 vol|750ml",
-      "canonicalName": "berian fauna toro roble 14 vol",
-      "canonicalKey": "berian fauna toro roble 14 vol|750ml",
-      "quantity": {
-        "value": 750,
-        "unit": "ml",
-        "label": "750 ml",
-        "multipack": null
-      },
-      "aliases": [
-        "berian Fauna Toro Roble 14.5% Vol."
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 3.99,
-      "maxPrice": 3.99
-    },
-    {
       "id": "bevande zero san benedetto|1200ml",
       "canonicalName": "bevande zero san benedetto",
       "canonicalKey": "bevande zero san benedetto|1200ml",
@@ -2895,6 +2875,26 @@
       "offersCount": 1,
       "minPrice": 6.99,
       "maxPrice": 6.99
+    },
+    {
+      "id": "bolle spumante rose extra dry millesimato 11 vol|750ml",
+      "canonicalName": "bolle spumante rose extra dry millesimato 11 vol",
+      "canonicalKey": "bolle spumante rose extra dry millesimato 11 vol|750ml",
+      "quantity": {
+        "value": 750,
+        "unit": "ml",
+        "label": "750 ml",
+        "multipack": null
+      },
+      "aliases": [
+        "LE BOLLÈ Spumante rosè extra dry millesimato 11.5% Vol."
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 3.99,
+      "maxPrice": 3.99
     },
     {
       "id": "borotalco deodorante",
@@ -4385,6 +4385,26 @@
       "offersCount": 1,
       "minPrice": 0.69,
       "maxPrice": 0.69
+    },
+    {
+      "id": "cremant de loire aop rose 12 vol|750ml",
+      "canonicalName": "cremant de loire aop rose 12 vol",
+      "canonicalKey": "cremant de loire aop rose 12 vol|750ml",
+      "quantity": {
+        "value": 750,
+        "unit": "ml",
+        "label": "750 ml",
+        "multipack": null
+      },
+      "aliases": [
+        "Crémant de Loire AOP Rosè 12% Vol."
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 5.99,
+      "maxPrice": 5.99
     },
     {
       "id": "cremoso cameo",
@@ -8993,26 +9013,6 @@
       "maxPrice": 1.99
     },
     {
-      "id": "fantini notturnia merlot rosato 12 vol|750ml",
-      "canonicalName": "fantini notturnia merlot rosato 12 vol",
-      "canonicalKey": "fantini notturnia merlot rosato 12 vol|750ml",
-      "quantity": {
-        "value": 750,
-        "unit": "ml",
-        "label": "750 ml",
-        "multipack": null
-      },
-      "aliases": [
-        "FANTINI Notturnia Merlot Rosato 12.5% Vol."
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 5.99,
-      "maxPrice": 5.99
-    },
-    {
       "id": "favorina arachidi ricoperte cioccolato fondente latte bianco|250g",
       "canonicalName": "favorina arachidi ricoperte cioccolato fondente latte bianco",
       "canonicalKey": "favorina arachidi ricoperte cioccolato fondente latte bianco|250g",
@@ -10301,26 +10301,6 @@
       "maxPrice": 2.99
     },
     {
-      "id": "filolama chardonnay fiano puglia igp 12 vol|750ml",
-      "canonicalName": "filolama chardonnay fiano puglia igp 12 vol",
-      "canonicalKey": "filolama chardonnay fiano puglia igp 12 vol|750ml",
-      "quantity": {
-        "value": 750,
-        "unit": "ml",
-        "label": "750 ml",
-        "multipack": null
-      },
-      "aliases": [
-        "FILOLAMA Chardonnay-Fiano Puglia IGP 12% Vol."
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 3.99,
-      "maxPrice": 3.99
-    },
-    {
       "id": "fin carre cioccolato latte caramello",
       "canonicalName": "fin carre cioccolato latte caramello",
       "canonicalKey": "fin carre cioccolato latte caramello",
@@ -10499,6 +10479,26 @@
       "offersCount": 1,
       "minPrice": 2.99,
       "maxPrice": 2.99
+    },
+    {
+      "id": "flaureo spumante grillo brut 11 vol|750ml",
+      "canonicalName": "flaureo spumante grillo brut 11 vol",
+      "canonicalKey": "flaureo spumante grillo brut 11 vol|750ml",
+      "quantity": {
+        "value": 750,
+        "unit": "ml",
+        "label": "750 ml",
+        "multipack": null
+      },
+      "aliases": [
+        "FLAUREO Spumante Grillo Brut 11% Vol."
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 3.99,
+      "maxPrice": 3.99
     },
     {
       "id": "focaccia tradizionale|130g",
@@ -10939,6 +10939,26 @@
       "offersCount": 1,
       "minPrice": 3.59,
       "maxPrice": 3.59
+    },
+    {
+      "id": "gewurztraminer elsass aop 13 vol|750ml",
+      "canonicalName": "gewurztraminer elsass aop 13 vol",
+      "canonicalKey": "gewurztraminer elsass aop 13 vol|750ml",
+      "quantity": {
+        "value": 750,
+        "unit": "ml",
+        "label": "750 ml",
+        "multipack": null
+      },
+      "aliases": [
+        "Gewürztraminer Elsass AOP 13.5% Vol."
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 4.99,
+      "maxPrice": 4.99
     },
     {
       "id": "ghiaccioli gelizie|1400g",
@@ -13196,6 +13216,26 @@
       "maxPrice": 12.99
     },
     {
+      "id": "livarno profumatore ambienti diverse fragranze|500ml",
+      "canonicalName": "livarno profumatore ambienti diverse fragranze",
+      "canonicalKey": "livarno profumatore ambienti diverse fragranze|500ml",
+      "quantity": {
+        "value": 500,
+        "unit": "ml",
+        "label": "500 ml",
+        "multipack": null
+      },
+      "aliases": [
+        "LIVARNO Profumatore per ambienti In diverse fragranze"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 8.99,
+      "maxPrice": 8.99
+    },
+    {
       "id": "livarno scaffale portaoggetti bambini scatole estraibili|2000g",
       "canonicalName": "livarno scaffale portaoggetti bambini scatole estraibili",
       "canonicalKey": "livarno scaffale portaoggetti bambini scatole estraibili|2000g",
@@ -13299,6 +13339,26 @@
       "offersCount": 1,
       "minPrice": 5.99,
       "maxPrice": 5.99
+    },
+    {
+      "id": "lunamora negroamaro spumante extra dry 11 vol|750ml",
+      "canonicalName": "lunamora negroamaro spumante extra dry 11 vol",
+      "canonicalKey": "lunamora negroamaro spumante extra dry 11 vol|750ml",
+      "quantity": {
+        "value": 750,
+        "unit": "ml",
+        "label": "750 ml",
+        "multipack": null
+      },
+      "aliases": [
+        "LUNAMORA Negroamaro Spumante Extra-Dry 11% Vol."
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 3.49,
+      "maxPrice": 3.49
     },
     {
       "id": "lunedi 12",
@@ -13844,26 +13904,6 @@
       "offersCount": 1,
       "minPrice": 1.79,
       "maxPrice": 1.79
-    },
-    {
-      "id": "marca gewurztraminer elsass 13 vol|750ml",
-      "canonicalName": "marca gewurztraminer elsass 13 vol",
-      "canonicalKey": "marca gewurztraminer elsass 13 vol|750ml",
-      "quantity": {
-        "value": 750,
-        "unit": "ml",
-        "label": "750 ml",
-        "multipack": null
-      },
-      "aliases": [
-        "MARCA Gewürztraminer Elsass 13.5% Vol."
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 4.99,
-      "maxPrice": 4.99
     },
     {
       "id": "maxi hamburger bovino adulto scottona|250g",
@@ -14899,6 +14939,26 @@
       "offersCount": 1,
       "minPrice": 1.59,
       "maxPrice": 1.59
+    },
+    {
+      "id": "mures nero troia igp 13 vol|750ml",
+      "canonicalName": "mures nero troia igp 13 vol",
+      "canonicalKey": "mures nero troia igp 13 vol|750ml",
+      "quantity": {
+        "value": 750,
+        "unit": "ml",
+        "label": "750 ml",
+        "multipack": null
+      },
+      "aliases": [
+        "MURES Nero di Troia IGP 13% Vol."
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 2.99,
+      "maxPrice": 2.99
     },
     {
       "id": "muschio bianco|2070ml",
@@ -17487,9 +17547,9 @@
       "maxPrice": 1.65
     },
     {
-      "id": "prosecco spumante conegliano valdobbiadene superiore docg 10 vol|750ml",
-      "canonicalName": "prosecco spumante conegliano valdobbiadene superiore docg 10 vol",
-      "canonicalKey": "prosecco spumante conegliano valdobbiadene superiore docg 10 vol|750ml",
+      "id": "prosecco spumante valdobbiadene superiore docg 10 vol|750ml",
+      "canonicalName": "prosecco spumante valdobbiadene superiore docg 10 vol",
+      "canonicalKey": "prosecco spumante valdobbiadene superiore docg 10 vol|750ml",
       "quantity": {
         "value": 750,
         "unit": "ml",
@@ -17497,7 +17557,7 @@
         "multipack": null
       },
       "aliases": [
-        "Prosecco Spumante Conegliano Valdobbiadene Superiore DOCG 10.5% Vol."
+        "Prosecco Spumante Valdobbiadene Superiore DOCG 10.5% Vol."
       ],
       "stores": [
         "Lidl"
@@ -17505,26 +17565,6 @@
       "offersCount": 1,
       "minPrice": 4.99,
       "maxPrice": 4.99
-    },
-    {
-      "id": "prosecco spumante rose 10 vol|750ml",
-      "canonicalName": "prosecco spumante rose 10 vol",
-      "canonicalKey": "prosecco spumante rose 10 vol|750ml",
-      "quantity": {
-        "value": 750,
-        "unit": "ml",
-        "label": "750 ml",
-        "multipack": null
-      },
-      "aliases": [
-        "Prosecco spumante rosè 10.5% Vol."
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 4.29,
-      "maxPrice": 4.29
     },
     {
       "id": "provola dolce scamorza affumicata valbonta|140g",
@@ -17965,6 +18005,21 @@
       "offersCount": 1,
       "minPrice": 4.04,
       "maxPrice": 4.04
+    },
+    {
+      "id": "regalo natale approfittane ora",
+      "canonicalName": "regalo natale approfittane ora",
+      "canonicalKey": "regalo natale approfittane ora",
+      "quantity": null,
+      "aliases": [
+        "regalo di Natale Alla Approfittane ora"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 2.99,
+      "maxPrice": 2.99
     },
     {
       "id": "revitalift crema viso giorno dermo expertise laser x3 assortita|100ml",
@@ -18558,8 +18613,8 @@
         "Lidl"
       ],
       "offersCount": 1,
-      "minPrice": 2.49,
-      "maxPrice": 2.49
+      "minPrice": 1.99,
+      "maxPrice": 1.99
     },
     {
       "id": "sapone liquido today|1000ml",
