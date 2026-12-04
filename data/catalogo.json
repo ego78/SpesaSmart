@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T04:58:17.197Z",
+  "generatedAt": "2026-12-04T05:56:32.386Z",
   "items": [
     {
       "id": "10 2026|150g",
@@ -8706,8 +8706,8 @@
       "stores": [
         "Lidl"
       ],
-      "offersCount": 1,
-      "minPrice": 2.99,
+      "offersCount": 2,
+      "minPrice": 2.89,
       "maxPrice": 2.99
     },
     {
@@ -8749,6 +8749,21 @@
       "offersCount": 1,
       "minPrice": 1.99,
       "maxPrice": 1.99
+    },
+    {
+      "id": "kg ocean sea code gamberi",
+      "canonicalName": "kg ocean sea code gamberi",
+      "canonicalKey": "kg ocean sea code gamberi",
+      "quantity": null,
+      "aliases": [
+        "kg OCEAN SEA Code di gamberi"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 5.99,
+      "maxPrice": 5.99
     },
     {
       "id": "kinder approfittane sorpresa ora babbo natale|75g",
@@ -8923,8 +8938,8 @@
         "Lidl"
       ],
       "offersCount": 1,
-      "minPrice": 3.19,
-      "maxPrice": 3.19
+      "minPrice": 2.49,
+      "maxPrice": 2.49
     },
     {
       "id": "lidl plus|320g",
@@ -8958,8 +8973,8 @@
         "Lidl"
       ],
       "offersCount": 1,
-      "minPrice": 13.99,
-      "maxPrice": 13.99
+      "minPrice": 12.9,
+      "maxPrice": 12.9
     },
     {
       "id": "lidl plus carote fucino igp|800g",
@@ -10049,6 +10064,86 @@
       "maxPrice": 1.79
     },
     {
+      "id": "max world bastoncini carne essiccata diversi assortimenti|176g",
+      "canonicalName": "max world bastoncini carne essiccata diversi assortimenti",
+      "canonicalKey": "max world bastoncini carne essiccata diversi assortimenti|176g",
+      "quantity": {
+        "value": 176,
+        "unit": "g",
+        "label": "176 g",
+        "multipack": null
+      },
+      "aliases": [
+        "MAX'S WORLD Bastoncini di carne essiccata In diversi gusti e assortimenti"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 2.19,
+      "maxPrice": 2.19
+    },
+    {
+      "id": "max world bocconcini salsa cani diversi assortimenti|1250g",
+      "canonicalName": "max world bocconcini salsa cani diversi assortimenti",
+      "canonicalKey": "max world bocconcini salsa cani diversi assortimenti|1250g",
+      "quantity": {
+        "value": 1250,
+        "unit": "g",
+        "label": "1250 g",
+        "multipack": null
+      },
+      "aliases": [
+        "MAX’S WORLD Bocconcini in salsa per cani In diversi gusti e assortimenti"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 1.39,
+      "maxPrice": 1.39
+    },
+    {
+      "id": "max world bocconcini salsa cani diversi assortimenti|415g",
+      "canonicalName": "max world bocconcini salsa cani diversi assortimenti",
+      "canonicalKey": "max world bocconcini salsa cani diversi assortimenti|415g",
+      "quantity": {
+        "value": 415,
+        "unit": "g",
+        "label": "415 g",
+        "multipack": null
+      },
+      "aliases": [
+        "MAX’S WORLD Bocconcini in salsa per cani In diversi gusti e assortimenti"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 0.69,
+      "maxPrice": 0.69
+    },
+    {
+      "id": "max world pate cani diversi assortimenti|300g",
+      "canonicalName": "max world pate cani diversi assortimenti",
+      "canonicalKey": "max world pate cani diversi assortimenti|300g",
+      "quantity": {
+        "value": 300,
+        "unit": "g",
+        "label": "300 g",
+        "multipack": null
+      },
+      "aliases": [
+        "MAX'S WORLD Patè per cani In diversi gusti e assortimenti"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 0.85,
+      "maxPrice": 0.85
+    },
+    {
       "id": "mele",
       "canonicalName": "mele",
       "canonicalKey": "mele",
@@ -10097,6 +10192,66 @@
       "offersCount": 1,
       "minPrice": 0.99,
       "maxPrice": 0.99
+    },
+    {
+      "id": "mila world bocconcini gatto|2040g",
+      "canonicalName": "mila world bocconcini gatto",
+      "canonicalKey": "mila world bocconcini gatto|2040g",
+      "quantity": {
+        "value": 2040,
+        "unit": "g",
+        "label": "2040 g",
+        "multipack": null
+      },
+      "aliases": [
+        "MILA'S WORLD Bocconcini per gatto"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 5.99,
+      "maxPrice": 5.99
+    },
+    {
+      "id": "mila world bocconcini salsa gatti diversi assortimenti|415g",
+      "canonicalName": "mila world bocconcini salsa gatti diversi assortimenti",
+      "canonicalKey": "mila world bocconcini salsa gatti diversi assortimenti|415g",
+      "quantity": {
+        "value": 415,
+        "unit": "g",
+        "label": "415 g",
+        "multipack": null
+      },
+      "aliases": [
+        "MILA'S WORLD Bocconcini in salsa per gatti In diversi gusti e assortimenti"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 0.69,
+      "maxPrice": 0.69
+    },
+    {
+      "id": "mila world latte gatti|400ml",
+      "canonicalName": "mila world latte gatti",
+      "canonicalKey": "mila world latte gatti|400ml",
+      "quantity": {
+        "value": 400,
+        "unit": "ml",
+        "label": "400 ml",
+        "multipack": null
+      },
+      "aliases": [
+        "MILA'S WORLD Latte per gatti"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 1.49,
+      "maxPrice": 1.49
     },
     {
       "id": "milbona besciamella senza lattosio glutine|500ml",
@@ -10894,21 +11049,6 @@
       "maxPrice": 6.99
     },
     {
-      "id": "ocean sea",
-      "canonicalName": "ocean sea",
-      "canonicalKey": "ocean sea",
-      "quantity": null,
-      "aliases": [
-        "OCEAN SEA"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 5.99,
-      "maxPrice": 5.99
-    },
-    {
       "id": "ocean sea code gamberi argentini sgusciate devenate|240g",
       "canonicalName": "ocean sea code gamberi argentini sgusciate devenate",
       "canonicalKey": "ocean sea code gamberi argentini sgusciate devenate|240g",
@@ -10925,8 +11065,8 @@
         "Lidl"
       ],
       "offersCount": 1,
-      "minPrice": 4.79,
-      "maxPrice": 4.79
+      "minPrice": 4.49,
+      "maxPrice": 4.49
     },
     {
       "id": "ocean sea filetti ribassato platessa|450g",
@@ -11105,8 +11245,8 @@
         "Lidl"
       ],
       "offersCount": 1,
-      "minPrice": 5.89,
-      "maxPrice": 5.89
+      "minPrice": 8.79,
+      "maxPrice": 8.79
     },
     {
       "id": "oreal revitalift filler giorno|100ml",
@@ -11125,8 +11265,8 @@
         "Lidl"
       ],
       "offersCount": 1,
-      "minPrice": 13.69,
-      "maxPrice": 13.69
+      "minPrice": 13.79,
+      "maxPrice": 13.79
     },
     {
       "id": "oreal tripla attiva crema anti rughe assortita|100ml",
@@ -12951,8 +13091,8 @@
         "Lidl"
       ],
       "offersCount": 1,
-      "minPrice": 11.49,
-      "maxPrice": 11.49
+      "minPrice": 13.79,
+      "maxPrice": 13.79
     },
     {
       "id": "ribassato etto pollo intero",
@@ -14841,8 +14981,8 @@
         "Lidl"
       ],
       "offersCount": 1,
-      "minPrice": 5.99,
-      "maxPrice": 5.99
+      "minPrice": 1.19,
+      "maxPrice": 1.19
     },
     {
       "id": "w5 sgrassatore universale",
