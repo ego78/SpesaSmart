@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:19:33.090Z",
+  "generatedAt": "2026-12-06T14:23:49.229Z",
   "familyCode": "FAMIGLIA-EGO78",
   "stores": [
     {
@@ -19,8 +19,8 @@
       "offerScope": "",
       "promotionId": "",
       "offersCount": 213,
-      "lastCheckedAt": "2026-12-05T14:19:33.090Z",
-      "lastSuccessfulUpdateAt": "2026-12-05T14:19:33.090Z"
+      "lastCheckedAt": "2026-12-06T14:23:49.228Z",
+      "lastSuccessfulUpdateAt": "2026-12-06T14:23:49.228Z"
     },
     {
       "familyCode": "FAMIGLIA-EGO78",
@@ -39,7 +39,7 @@
       "offerScope": "",
       "promotionId": "",
       "offersCount": 0,
-      "lastCheckedAt": "2026-12-05T14:19:33.090Z",
+      "lastCheckedAt": "2026-12-06T14:23:49.228Z",
       "lastSuccessfulUpdateAt": null
     },
     {
@@ -54,13 +54,13 @@
       "verified": false,
       "officialStoreId": "IT00812",
       "officialStoreAlias": "sava",
-      "flyerId": "i",
-      "flyerUrl": "https://www.lidl.it/l/it/volantini/i",
+      "flyerId": "offerte-valide-dal-10-12-al-16-12-nuova-apertura-lurago-marinone/ar/0",
+      "flyerUrl": "https://www.lidl.it/l/it/volantini/offerte-valide-dal-10-12-al-16-12-nuova-apertura-lurago-marinone/ar/0",
       "offerScope": "national-chain",
       "promotionId": "",
-      "offersCount": 686,
-      "lastCheckedAt": "2026-12-05T14:19:33.090Z",
-      "lastSuccessfulUpdateAt": "2026-12-05T14:19:33.090Z"
+      "offersCount": 1118,
+      "lastCheckedAt": "2026-12-06T14:23:49.228Z",
+      "lastSuccessfulUpdateAt": "2026-12-06T14:23:49.228Z"
     }
   ]
 }
