@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:40:55.546Z",
+  "generatedAt": "2026-12-09T18:57:23.084Z",
   "items": [
     {
       "id": "10 2026|150g",
@@ -592,21 +592,6 @@
       "maxPrice": 4.19
     },
     {
-      "id": "aia aequilibrium petto pollo",
-      "canonicalName": "aia aequilibrium petto pollo",
-      "canonicalKey": "aia aequilibrium petto pollo",
-      "quantity": null,
-      "aliases": [
-        "AIA Aequilibrium Petto di pollo"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 2.89,
-      "maxPrice": 2.89
-    },
-    {
       "id": "albero pigne fiocchi rossi natale altezza 40 cm approfittane ora",
       "canonicalName": "albero pigne fiocchi rossi natale altezza 40 cm approfittane ora",
       "canonicalKey": "albero pigne fiocchi rossi natale altezza 40 cm approfittane ora",
@@ -757,61 +742,6 @@
       "maxPrice": 3.49
     },
     {
-      "id": "alesto pistacchi",
-      "canonicalName": "alesto pistacchi",
-      "canonicalKey": "alesto pistacchi",
-      "quantity": null,
-      "aliases": [
-        "ALESTO Pistacchi"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 4.25,
-      "maxPrice": 4.25
-    },
-    {
-      "id": "alesto pistacchi californiani tostati salati non|250g",
-      "canonicalName": "alesto pistacchi californiani tostati salati non",
-      "canonicalKey": "alesto pistacchi californiani tostati salati non|250g",
-      "quantity": {
-        "value": 250,
-        "unit": "g",
-        "label": "250 g",
-        "multipack": null
-      },
-      "aliases": [
-        "ALESTO Pistacchi Californiani tostati Salati o non salati"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 2.99,
-      "maxPrice": 2.99
-    },
-    {
-      "id": "ali pollo piccanti cotte|500g",
-      "canonicalName": "ali pollo piccanti cotte",
-      "canonicalKey": "ali pollo piccanti cotte|500g",
-      "quantity": {
-        "value": 500,
-        "unit": "g",
-        "label": "500 g",
-        "multipack": null
-      },
-      "aliases": [
-        "Ali di pollo piccanti cotte"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 2.79,
-      "maxPrice": 2.79
-    },
-    {
       "id": "allini",
       "canonicalName": "allini",
       "canonicalKey": "allini",
@@ -915,26 +845,6 @@
       "offersCount": 1,
       "minPrice": 11.99,
       "maxPrice": 11.99
-    },
-    {
-      "id": "amica chips classica|190g",
-      "canonicalName": "amica chips classica",
-      "canonicalKey": "amica chips classica|190g",
-      "quantity": {
-        "value": 190,
-        "unit": "g",
-        "label": "190 g",
-        "multipack": null
-      },
-      "aliases": [
-        "AMICA CHIPS Classica"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 1.11,
-      "maxPrice": 1.49
     },
     {
       "id": "amica chips patatine classiche|500g",
@@ -1727,26 +1637,6 @@
       "maxPrice": 9.99
     },
     {
-      "id": "arance|2000g",
-      "canonicalName": "arance",
-      "canonicalKey": "arance|2000g",
-      "quantity": {
-        "value": 2000,
-        "unit": "g",
-        "label": "2 kg",
-        "multipack": null
-      },
-      "aliases": [
-        "Arance"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 1.79,
-      "maxPrice": 3.49
-    },
-    {
       "id": "arance foglia lidl plus",
       "canonicalName": "arance foglia lidl plus",
       "canonicalKey": "arance foglia lidl plus",
@@ -2067,41 +1957,6 @@
       "maxPrice": 14.99
     },
     {
-      "id": "baresa olive verdi giganti denocciolate",
-      "canonicalName": "baresa olive verdi giganti denocciolate",
-      "canonicalKey": "baresa olive verdi giganti denocciolate",
-      "quantity": null,
-      "aliases": [
-        "BARESA Olive verdi giganti Denocciolate"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 2.29,
-      "maxPrice": 2.29
-    },
-    {
-      "id": "baresa olive verdi giganti denocciolate|260g",
-      "canonicalName": "baresa olive verdi giganti denocciolate",
-      "canonicalKey": "baresa olive verdi giganti denocciolate|260g",
-      "quantity": {
-        "value": 260,
-        "unit": "g",
-        "label": "260 g",
-        "multipack": null
-      },
-      "aliases": [
-        "BARESA Olive verdi giganti Denocciolate"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 1.59,
-      "maxPrice": 2.29
-    },
-    {
       "id": "barrette kellogg",
       "canonicalName": "barrette kellogg",
       "canonicalKey": "barrette kellogg",
@@ -2180,46 +2035,6 @@
       "offersCount": 1,
       "minPrice": 39.99,
       "maxPrice": 39.99
-    },
-    {
-      "id": "bauli buondi classico|198g",
-      "canonicalName": "bauli buondi classico",
-      "canonicalKey": "bauli buondi classico|198g",
-      "quantity": {
-        "value": 198,
-        "unit": "g",
-        "label": "198 g",
-        "multipack": null
-      },
-      "aliases": [
-        "BAULI Buondì classico"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.19,
-      "maxPrice": 1.19
-    },
-    {
-      "id": "belbake gocce cioccolato fondente|200g",
-      "canonicalName": "belbake gocce cioccolato fondente",
-      "canonicalKey": "belbake gocce cioccolato fondente|200g",
-      "quantity": {
-        "value": 200,
-        "unit": "g",
-        "label": "200 g",
-        "multipack": null
-      },
-      "aliases": [
-        "BELBAKE Gocce di cioccolato Fondente"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 1.69,
-      "maxPrice": 2.49
     },
     {
       "id": "bellanova malvasia nera puglia igp 16 18 13 vol|2pz",
@@ -2470,26 +2285,6 @@
       "offersCount": 1,
       "minPrice": 1.99,
       "maxPrice": 1.99
-    },
-    {
-      "id": "bocconcini petto pollo|400g",
-      "canonicalName": "bocconcini petto pollo",
-      "canonicalKey": "bocconcini petto pollo|400g",
-      "quantity": {
-        "value": 400,
-        "unit": "g",
-        "label": "400 g",
-        "multipack": null
-      },
-      "aliases": [
-        "Bocconcini di petto di pollo"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 3.19,
-      "maxPrice": 3.19
     },
     {
       "id": "bocconcini polpo|130g",
@@ -2900,36 +2695,6 @@
       "offersCount": 1,
       "minPrice": 0.89,
       "maxPrice": 0.89
-    },
-    {
-      "id": "caldo",
-      "canonicalName": "caldo",
-      "canonicalKey": "caldo",
-      "quantity": null,
-      "aliases": [
-        "CALDO"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 9.99,
-      "maxPrice": 9.99
-    },
-    {
-      "id": "caldo patate",
-      "canonicalName": "caldo patate",
-      "canonicalKey": "caldo patate",
-      "quantity": null,
-      "aliases": [
-        "CALDO Patate"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 7.99,
-      "maxPrice": 7.99
     },
     {
       "id": "calgon approfittane additivo gel ora lavatrice power igiene|2250ml",
@@ -3377,21 +3142,6 @@
       "maxPrice": 0.99
     },
     {
-      "id": "cetrioli lunghi",
-      "canonicalName": "cetrioli lunghi",
-      "canonicalKey": "cetrioli lunghi",
-      "quantity": null,
-      "aliases": [
-        "Cetrioli lunghi"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 0.79,
-      "maxPrice": 0.79
-    },
-    {
       "id": "chanteclair detersivo lavatrice|46pz",
       "canonicalName": "chanteclair detersivo lavatrice",
       "canonicalKey": "chanteclair detersivo lavatrice|46pz",
@@ -3465,41 +3215,6 @@
       "offersCount": 1,
       "minPrice": 1.49,
       "maxPrice": 1.49
-    },
-    {
-      "id": "chef select involtini primavera verdure mini pollo",
-      "canonicalName": "chef select involtini primavera verdure mini pollo",
-      "canonicalKey": "chef select involtini primavera verdure mini pollo",
-      "quantity": null,
-      "aliases": [
-        "CHEF SELECT Involtini primavera Con verdure, mini con verdure o con pollo"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 3.79,
-      "maxPrice": 3.79
-    },
-    {
-      "id": "chef select involtini primavera verdure mini pollo|400g",
-      "canonicalName": "chef select involtini primavera verdure mini pollo",
-      "canonicalKey": "chef select involtini primavera verdure mini pollo|400g",
-      "quantity": {
-        "value": 400,
-        "unit": "g",
-        "label": "400 g",
-        "multipack": null
-      },
-      "aliases": [
-        "CHEF SELECT Involtini primavera Con verdure, mini con verdure o con pollo"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 2.09,
-      "maxPrice": 2.09
     },
     {
       "id": "chef select lidl plus insalata ricca",
@@ -3610,26 +3325,6 @@
       "offersCount": 1,
       "minPrice": 4.99,
       "maxPrice": 4.99
-    },
-    {
-      "id": "chef select pollo diavola patate|500g",
-      "canonicalName": "chef select pollo diavola patate",
-      "canonicalKey": "chef select pollo diavola patate|500g",
-      "quantity": {
-        "value": 500,
-        "unit": "g",
-        "label": "500 g",
-        "multipack": null
-      },
-      "aliases": [
-        "CHEF SELECT Pollo alla diavola con patate"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 2.49,
-      "maxPrice": 3.69
     },
     {
       "id": "chef select pure patate|650g",
@@ -4482,86 +4177,6 @@
       "maxPrice": 0.99
     },
     {
-      "id": "crivit",
-      "canonicalName": "crivit",
-      "canonicalKey": "crivit",
-      "quantity": null,
-      "aliases": [
-        "CRIVIT"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 6.49,
-      "maxPrice": 6.49
-    },
-    {
-      "id": "crivit|30000ml",
-      "canonicalName": "crivit",
-      "canonicalKey": "crivit|30000ml",
-      "quantity": {
-        "value": 30000,
-        "unit": "ml",
-        "label": "30 L",
-        "multipack": null
-      },
-      "aliases": [
-        "CRIVIT"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 6.49,
-      "maxPrice": 6.49
-    },
-    {
-      "id": "crivit guantoni boxe",
-      "canonicalName": "crivit guantoni boxe",
-      "canonicalKey": "crivit guantoni boxe",
-      "quantity": null,
-      "aliases": [
-        "CRIVIT Guantoni da boxe"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 7.49,
-      "maxPrice": 14.99
-    },
-    {
-      "id": "crivit met badminton massimo giocatori racchette",
-      "canonicalName": "crivit met badminton massimo giocatori racchette",
-      "canonicalKey": "crivit met badminton massimo giocatori racchette",
-      "quantity": null,
-      "aliases": [
-        "CRIVIT Met per Badminton Per un massimo di 4 giocatori: 4 racchette"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 4.99,
-      "maxPrice": 9.99
-    },
-    {
-      "id": "crivit set attrezzi",
-      "canonicalName": "crivit set attrezzi",
-      "canonicalKey": "crivit set attrezzi",
-      "quantity": null,
-      "aliases": [
-        "CRIVIT Set attrezzi"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 9.99,
-      "maxPrice": 9.99
-    },
-    {
       "id": "croccantini gatti active procat|800g",
       "canonicalName": "croccantini gatti active procat",
       "canonicalKey": "croccantini gatti active procat|800g",
@@ -4715,26 +4330,6 @@
       "offersCount": 1,
       "minPrice": 0.79,
       "maxPrice": 0.79
-    },
-    {
-      "id": "danone activia fibre|960g",
-      "canonicalName": "danone activia fibre",
-      "canonicalKey": "danone activia fibre|960g",
-      "quantity": {
-        "value": 960,
-        "unit": "g",
-        "label": "960 g",
-        "multipack": 8
-      },
-      "aliases": [
-        "DANONE Activia Fibre"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 2.79,
-      "maxPrice": 2.79
     },
     {
       "id": "dash pods",
@@ -8170,26 +7765,6 @@
       "maxPrice": 1.49
     },
     {
-      "id": "doria doriano crackers|700g",
-      "canonicalName": "doria doriano crackers",
-      "canonicalKey": "doria doriano crackers|700g",
-      "quantity": {
-        "value": 700,
-        "unit": "g",
-        "label": "700 g",
-        "multipack": null
-      },
-      "aliases": [
-        "DORIA Doriano Crackers"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 1.59,
-      "maxPrice": 2.29
-    },
-    {
       "id": "esmara",
       "canonicalName": "esmara",
       "canonicalKey": "esmara",
@@ -10246,26 +9821,6 @@
       "maxPrice": 2.99
     },
     {
-      "id": "fin carre cioccolato latte nocciole intere|300g",
-      "canonicalName": "fin carre cioccolato latte nocciole intere",
-      "canonicalKey": "fin carre cioccolato latte nocciole intere|300g",
-      "quantity": {
-        "value": 300,
-        "unit": "g",
-        "label": "300 g",
-        "multipack": null
-      },
-      "aliases": [
-        "FIN CARRÉ Cioccolato al latte con nocciole intere"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 2.59,
-      "maxPrice": 2.59
-    },
-    {
       "id": "findus pisellini primavera|660g",
       "canonicalName": "findus pisellini primavera",
       "canonicalKey": "findus pisellini primavera|660g",
@@ -10499,26 +10054,6 @@
       "offersCount": 1,
       "minPrice": 2.99,
       "maxPrice": 2.99
-    },
-    {
-      "id": "freeway the pesca limone infuso|1200ml",
-      "canonicalName": "freeway the pesca limone infuso",
-      "canonicalKey": "freeway the pesca limone infuso|1200ml",
-      "quantity": {
-        "value": 1200,
-        "unit": "ml",
-        "label": "1200 ml",
-        "multipack": 6
-      },
-      "aliases": [
-        "FREEWAY Thé alla pesca o al limone Con infuso di thé"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 0.79,
-      "maxPrice": 0.79
     },
     {
       "id": "freshona soia edamame bio|260g",
@@ -10982,30 +10517,14 @@
       "quantity": null,
       "aliases": [
         "Alla Da giovedì 10/12 al 16/12",
-        "Da giovedì 10/12 al 16/12",
-        "Da giovedì 10/12 al 16/12 Da giovedì 1/10 al 7/10"
+        "Da giovedì 10/12 al 16/12"
       ],
       "stores": [
         "Lidl"
       ],
-      "offersCount": 5,
-      "minPrice": 2.25,
-      "maxPrice": 49
-    },
-    {
-      "id": "giovedi 10 12 16 350",
-      "canonicalName": "giovedi 10 12 16 350",
-      "canonicalKey": "giovedi 10 12 16 350",
-      "quantity": null,
-      "aliases": [
-        "Da giovedì 10/12 al 16/12 350 W"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 19.99,
-      "maxPrice": 19.99
+      "offersCount": 2,
+      "minPrice": 2.29,
+      "maxPrice": 2.79
     },
     {
       "id": "giovedi 12",
@@ -11092,26 +10611,6 @@
       "offersCount": 1,
       "minPrice": 2.49,
       "maxPrice": 2.49
-    },
-    {
-      "id": "gorgonzola piccante dop|200g",
-      "canonicalName": "gorgonzola piccante dop",
-      "canonicalKey": "gorgonzola piccante dop|200g",
-      "quantity": {
-        "value": 200,
-        "unit": "g",
-        "label": "200 g",
-        "multipack": null
-      },
-      "aliases": [
-        "Gorgonzola piccante DOP"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.69,
-      "maxPrice": 1.69
     },
     {
       "id": "gran chicco campiello|410g",
@@ -11269,46 +10768,6 @@
       "maxPrice": 12.49
     },
     {
-      "id": "hamburger tacchino|200g",
-      "canonicalName": "hamburger tacchino",
-      "canonicalKey": "hamburger tacchino|200g",
-      "quantity": {
-        "value": 200,
-        "unit": "g",
-        "label": "200 g",
-        "multipack": null
-      },
-      "aliases": [
-        "Hamburger di tacchino"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 0.89,
-      "maxPrice": 0.89
-    },
-    {
-      "id": "harvest basket patatine fritte|3000g",
-      "canonicalName": "harvest basket patatine fritte",
-      "canonicalKey": "harvest basket patatine fritte|3000g",
-      "quantity": {
-        "value": 3000,
-        "unit": "g",
-        "label": "3 kg",
-        "multipack": null
-      },
-      "aliases": [
-        "HARVEST BASKET Patatine fritte"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 1.59,
-      "maxPrice": 4.19
-    },
-    {
       "id": "head",
       "canonicalName": "head",
       "canonicalKey": "head",
@@ -11369,8 +10828,8 @@
       "stores": [
         "Lidl"
       ],
-      "offersCount": 3,
-      "minPrice": 2.79,
+      "offersCount": 2,
+      "minPrice": 9.99,
       "maxPrice": 12.99
     },
     {
@@ -11459,26 +10918,6 @@
       "maxPrice": 1.99
     },
     {
-      "id": "italiamo glassa aceto balsamico modena igp|250ml",
-      "canonicalName": "italiamo glassa aceto balsamico modena igp",
-      "canonicalKey": "italiamo glassa aceto balsamico modena igp|250ml",
-      "quantity": {
-        "value": 250,
-        "unit": "ml",
-        "label": "250 ml",
-        "multipack": null
-      },
-      "aliases": [
-        "ITALIAMO Glassa con “Aceto Balsamico di Modena IGP”"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 0.95,
-      "maxPrice": 1.39
-    },
-    {
       "id": "italiamo gorgonzola dop dolce bio|170g",
       "canonicalName": "italiamo gorgonzola dop dolce bio",
       "canonicalKey": "italiamo gorgonzola dop dolce bio|170g",
@@ -11497,46 +10936,6 @@
       "offersCount": 1,
       "minPrice": 1.99,
       "maxPrice": 1.99
-    },
-    {
-      "id": "italiamo gorgonzola piccante dop|200g",
-      "canonicalName": "italiamo gorgonzola piccante dop",
-      "canonicalKey": "italiamo gorgonzola piccante dop|200g",
-      "quantity": {
-        "value": 200,
-        "unit": "g",
-        "label": "200 g",
-        "multipack": null
-      },
-      "aliases": [
-        "ITALIAMO Gorgonzola piccante DOP"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 2.49,
-      "maxPrice": 2.49
-    },
-    {
-      "id": "italiamo guanciale stick carne 100 italiana|150g",
-      "canonicalName": "italiamo guanciale stick carne 100 italiana",
-      "canonicalKey": "italiamo guanciale stick carne 100 italiana|150g",
-      "quantity": {
-        "value": 150,
-        "unit": "g",
-        "label": "150 g",
-        "multipack": 2
-      },
-      "aliases": [
-        "ITALIAMO Guanciale in stick Carne 100% italiana"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.49,
-      "maxPrice": 1.49
     },
     {
       "id": "italiamo mozzarella",
@@ -11629,46 +11028,6 @@
       "maxPrice": 5.89
     },
     {
-      "id": "italiamo orecchiette cime rapa|500g",
-      "canonicalName": "italiamo orecchiette cime rapa",
-      "canonicalKey": "italiamo orecchiette cime rapa|500g",
-      "quantity": {
-        "value": 500,
-        "unit": "g",
-        "label": "500 g",
-        "multipack": null
-      },
-      "aliases": [
-        "ITALIAMO Orecchiette alle Cime di Rapa"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 1.49,
-      "maxPrice": 2.19
-    },
-    {
-      "id": "italiamo pane guttiau|200g",
-      "canonicalName": "italiamo pane guttiau",
-      "canonicalKey": "italiamo pane guttiau|200g",
-      "quantity": {
-        "value": 200,
-        "unit": "g",
-        "label": "200 g",
-        "multipack": null
-      },
-      "aliases": [
-        "ITALIAMO Pane Guttiau"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 1.99,
-      "maxPrice": 2.89
-    },
-    {
       "id": "italiamo pecorino sardo maturo dop|300g",
       "canonicalName": "italiamo pecorino sardo maturo dop",
       "canonicalKey": "italiamo pecorino sardo maturo dop|300g",
@@ -11687,66 +11046,6 @@
       "offersCount": 1,
       "minPrice": 4.19,
       "maxPrice": 4.19
-    },
-    {
-      "id": "italiamo pizza formaggi cotta forno legna|390g",
-      "canonicalName": "italiamo pizza formaggi cotta forno legna",
-      "canonicalKey": "italiamo pizza formaggi cotta forno legna|390g",
-      "quantity": {
-        "value": 390,
-        "unit": "g",
-        "label": "390 g",
-        "multipack": null
-      },
-      "aliases": [
-        "ITALIAMO Pizza 4 formaggi Cotta in forno a legna"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 1.99,
-      "maxPrice": 2.89
-    },
-    {
-      "id": "italiamo provolone valpadana piccante dop|300g",
-      "canonicalName": "italiamo provolone valpadana piccante dop",
-      "canonicalKey": "italiamo provolone valpadana piccante dop|300g",
-      "quantity": {
-        "value": 300,
-        "unit": "g",
-        "label": "300 g",
-        "multipack": null
-      },
-      "aliases": [
-        "ITALIAMO Provolone Valpadana Piccante DOP"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 2.29,
-      "maxPrice": 2.29
-    },
-    {
-      "id": "italiamo stracciatella|200g",
-      "canonicalName": "italiamo stracciatella",
-      "canonicalKey": "italiamo stracciatella|200g",
-      "quantity": {
-        "value": 200,
-        "unit": "g",
-        "label": "200 g",
-        "multipack": null
-      },
-      "aliases": [
-        "ITALIAMO Stracciatella"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.59,
-      "maxPrice": 1.59
     },
     {
       "id": "italiamo stracciatella senza lattosio|200g",
@@ -11957,26 +11256,6 @@
       "offersCount": 2,
       "minPrice": 2.25,
       "maxPrice": 3.49
-    },
-    {
-      "id": "knorr brodo granulare classico vegetale|250g",
-      "canonicalName": "knorr brodo granulare classico vegetale",
-      "canonicalKey": "knorr brodo granulare classico vegetale|250g",
-      "quantity": {
-        "value": 250,
-        "unit": "g",
-        "label": "250 g",
-        "multipack": null
-      },
-      "aliases": [
-        "KNORR Brodo granulare Classico o Vegetale"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 1.99,
-      "maxPrice": 2.79
     },
     {
       "id": "latte parzialmente scremato sterilgarda|1500ml",
@@ -13192,36 +12471,6 @@
       "maxPrice": 2.5
     },
     {
-      "id": "livarno tavolo bambini sedie 50 cm",
-      "canonicalName": "livarno tavolo bambini sedie 50 cm",
-      "canonicalKey": "livarno tavolo bambini sedie 50 cm",
-      "quantity": null,
-      "aliases": [
-        "LIVARNO Tavolo per bambini con 2 sedie Tavolo: 60 x 60 x 50 cm,"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 24.49,
-      "maxPrice": 24.49
-    },
-    {
-      "id": "livarno tavolo sedie bambini tavolino 50 cm 28 ciascuna",
-      "canonicalName": "livarno tavolo sedie bambini tavolino 50 cm 28 ciascuna",
-      "canonicalKey": "livarno tavolo sedie bambini tavolino 50 cm 28 ciascuna",
-      "quantity": null,
-      "aliases": [
-        "LIVARNO Tavolo con 2 sedie per bambini Tavolino: 59 x 48 x 50 cm Sedie: 28 x 51,5 x 28 cm (ciascuna)"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 14.99,
-      "maxPrice": 29.99
-    },
-    {
       "id": "lli cellino malloreddus medi pasta semola grano duro|500g",
       "canonicalName": "lli cellino malloreddus medi pasta semola grano duro",
       "canonicalKey": "lli cellino malloreddus medi pasta semola grano duro|500g",
@@ -13862,26 +13111,6 @@
       "maxPrice": 1.79
     },
     {
-      "id": "mars snickers twix|50g",
-      "canonicalName": "mars snickers twix",
-      "canonicalKey": "mars snickers twix|50g",
-      "quantity": {
-        "value": 50,
-        "unit": "g",
-        "label": "50 g",
-        "multipack": null
-      },
-      "aliases": [
-        "MARS/M&M’S/SNICKERS/TWIX"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 0.79,
-      "maxPrice": 0.79
-    },
-    {
       "id": "max world bastoncini carne essiccata diversi assortimenti|176g",
       "canonicalName": "max world bastoncini carne essiccata diversi assortimenti",
       "canonicalKey": "max world bastoncini carne essiccata diversi assortimenti|176g",
@@ -14187,26 +13416,6 @@
       "maxPrice": 2.45
     },
     {
-      "id": "milbona fontal 45 no mangimi ogm|400g",
-      "canonicalName": "milbona fontal 45 no mangimi ogm",
-      "canonicalKey": "milbona fontal 45 no mangimi ogm|400g",
-      "quantity": {
-        "value": 400,
-        "unit": "g",
-        "label": "400 g",
-        "multipack": null
-      },
-      "aliases": [
-        "MILBONA Fontal 45% no mangimi OGM"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 2.19,
-      "maxPrice": 2.19
-    },
-    {
       "id": "milbona formaggio fuso",
       "canonicalName": "milbona formaggio fuso",
       "canonicalKey": "milbona formaggio fuso",
@@ -14240,66 +13449,6 @@
       "offersCount": 1,
       "minPrice": 1.49,
       "maxPrice": 1.49
-    },
-    {
-      "id": "milbona formaggio stagionato latte vaccino|250g",
-      "canonicalName": "milbona formaggio stagionato latte vaccino",
-      "canonicalKey": "milbona formaggio stagionato latte vaccino|250g",
-      "quantity": {
-        "value": 250,
-        "unit": "g",
-        "label": "250 g",
-        "multipack": null
-      },
-      "aliases": [
-        "MILBONA Formaggio stagionato di latte vaccino"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.99,
-      "maxPrice": 1.99
-    },
-    {
-      "id": "milbona kefir frutta multi frutti lampone melograno|480g",
-      "canonicalName": "milbona kefir frutta multi frutti lampone melograno",
-      "canonicalKey": "milbona kefir frutta multi frutti lampone melograno|480g",
-      "quantity": {
-        "value": 480,
-        "unit": "g",
-        "label": "480 g",
-        "multipack": null
-      },
-      "aliases": [
-        "MILBONA Kefir alla frutta Multi-frutti o Lampone e melograno"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 0.79,
-      "maxPrice": 1.19
-    },
-    {
-      "id": "milbona mozzarella grattugiata|250g",
-      "canonicalName": "milbona mozzarella grattugiata",
-      "canonicalKey": "milbona mozzarella grattugiata|250g",
-      "quantity": {
-        "value": 250,
-        "unit": "g",
-        "label": "250 g",
-        "multipack": null
-      },
-      "aliases": [
-        "MILBONA Mozzarella grattugiata"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 1.59,
-      "maxPrice": 2.29
     },
     {
       "id": "mini carrello trasporto",
@@ -14567,21 +13716,6 @@
       "maxPrice": 7.99
     },
     {
-      "id": "mowi onigiri salmone salsa teriyaki",
-      "canonicalName": "mowi onigiri salmone salsa teriyaki",
-      "canonicalKey": "mowi onigiri salmone salsa teriyaki",
-      "quantity": null,
-      "aliases": [
-        "MOWI Onigiri di salmone con salsa Teriyaki"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.89,
-      "maxPrice": 1.89
-    },
-    {
       "id": "mozzarella light welless|125g",
       "canonicalName": "mozzarella light welless",
       "canonicalKey": "mozzarella light welless|125g",
@@ -14640,26 +13774,6 @@
       "offersCount": 1,
       "minPrice": 1.59,
       "maxPrice": 1.59
-    },
-    {
-      "id": "muller yogurt mix|150g",
-      "canonicalName": "muller yogurt mix",
-      "canonicalKey": "muller yogurt mix|150g",
-      "quantity": {
-        "value": 150,
-        "unit": "g",
-        "label": "150 g",
-        "multipack": null
-      },
-      "aliases": [
-        "MÜLLER Yogurt Müller Mix Assortito"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 1.19,
-      "maxPrice": 1.99
     },
     {
       "id": "multipack|750ml",
@@ -14885,41 +13999,6 @@
       "offersCount": 1,
       "minPrice": 29.99,
       "maxPrice": 29.99
-    },
-    {
-      "id": "nostromo",
-      "canonicalName": "nostromo",
-      "canonicalKey": "nostromo",
-      "quantity": null,
-      "aliases": [
-        "NOSTROMO"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 3.99,
-      "maxPrice": 3.99
-    },
-    {
-      "id": "nostromo tonno olio oliva|208g",
-      "canonicalName": "nostromo tonno olio oliva",
-      "canonicalKey": "nostromo tonno olio oliva|208g",
-      "quantity": {
-        "value": 208,
-        "unit": "g",
-        "label": "208 g",
-        "multipack": 4
-      },
-      "aliases": [
-        "NOSTROMO Tonno all’olio di oliva"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 3.29,
-      "maxPrice": 3.29
     },
     {
       "id": "novellini classico buona pasticceria|760g",
@@ -15150,26 +14229,6 @@
       "offersCount": 1,
       "minPrice": 0.99,
       "maxPrice": 0.99
-    },
-    {
-      "id": "nuggets pulled pork|200g",
-      "canonicalName": "nuggets pulled pork",
-      "canonicalKey": "nuggets pulled pork|200g",
-      "quantity": {
-        "value": 200,
-        "unit": "g",
-        "label": "200 g",
-        "multipack": null
-      },
-      "aliases": [
-        "Nuggets di pulled pork"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.69,
-      "maxPrice": 1.69
     },
     {
       "id": "numero giri larghezza piallatura 82 mm profondita truciolatura",
@@ -15477,21 +14536,6 @@
       "maxPrice": 9.49
     },
     {
-      "id": "onigiri salmone salsa teriyaki",
-      "canonicalName": "onigiri salmone salsa teriyaki",
-      "canonicalKey": "onigiri salmone salsa teriyaki",
-      "quantity": null,
-      "aliases": [
-        "Onigiri di salmone con salsa Teriyaki"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.89,
-      "maxPrice": 1.89
-    },
-    {
       "id": "ora cialde caffe macinato fresco",
       "canonicalName": "ora cialde caffe macinato fresco",
       "canonicalKey": "ora cialde caffe macinato fresco",
@@ -15662,26 +14706,6 @@
       "maxPrice": 0.79
     },
     {
-      "id": "oro saiwa biscotti classici|750g",
-      "canonicalName": "oro saiwa biscotti classici",
-      "canonicalKey": "oro saiwa biscotti classici|750g",
-      "quantity": {
-        "value": 750,
-        "unit": "g",
-        "label": "750 g",
-        "multipack": null
-      },
-      "aliases": [
-        "ORO SAIWA Biscotti classici"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 2.49,
-      "maxPrice": 2.49
-    },
-    {
       "id": "orzo solubile|120g",
       "canonicalName": "orzo solubile",
       "canonicalKey": "orzo solubile|120g",
@@ -15720,26 +14744,6 @@
       "offersCount": 1,
       "minPrice": 0.99,
       "maxPrice": 0.99
-    },
-    {
-      "id": "pagnotta semola grano duro|438g",
-      "canonicalName": "pagnotta semola grano duro",
-      "canonicalKey": "pagnotta semola grano duro|438g",
-      "quantity": {
-        "value": 438,
-        "unit": "g",
-        "label": "438 g",
-        "multipack": null
-      },
-      "aliases": [
-        "Pagnotta di semola di grano duro"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.29,
-      "maxPrice": 1.29
     },
     {
       "id": "paia calzini lavoro cat",
@@ -16097,8 +15101,8 @@
       "stores": [
         "Lidl"
       ],
-      "offersCount": 2,
-      "minPrice": 27.99,
+      "offersCount": 1,
+      "minPrice": 49,
       "maxPrice": 49
     },
     {
@@ -16173,42 +15177,12 @@
       "maxPrice": 19.99
     },
     {
-      "id": "parkside performance dispositivo localizzazione max profondita metallo 120 mm legno 38 linee elettriche 60",
-      "canonicalName": "parkside performance dispositivo localizzazione max profondita metallo 120 mm legno 38 linee elettriche 60",
-      "canonicalKey": "parkside performance dispositivo localizzazione max profondita metallo 120 mm legno 38 linee elettriche 60",
-      "quantity": null,
-      "aliases": [
-        "PARKSIDE PERFORMANCE Dispositivo di localizzazione Max. profondità di localizzazione: metallo 120 mm / legno 38 mm / linee elettriche 60 mm"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 27.99,
-      "maxPrice": 39.99
-    },
-    {
       "id": "parkside performance prezzo trapano avvitatore imbattibile ricaricabile",
       "canonicalName": "parkside performance prezzo trapano avvitatore imbattibile ricaricabile",
       "canonicalKey": "parkside performance prezzo trapano avvitatore imbattibile ricaricabile",
       "quantity": null,
       "aliases": [
         "PARKSIDE PERFORMANCE Prezzo Trapano avvitatore imbattibile ricaricabile"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 39.99,
-      "maxPrice": 39.99
-    },
-    {
-      "id": "parkside performance rifilatore ricaricabile adatto comuni frese albero mm numero giri vuoto",
-      "canonicalName": "parkside performance rifilatore ricaricabile adatto comuni frese albero mm numero giri vuoto",
-      "canonicalKey": "parkside performance rifilatore ricaricabile adatto comuni frese albero mm numero giri vuoto",
-      "quantity": null,
-      "aliases": [
-        "PARKSIDE PERFORMANCE Rifilatore ricaricabile Adatto per le comuni frese con albero da 6 o 8 mm Numero di giri a vuoto:"
       ],
       "stores": [
         "Lidl"
@@ -16391,21 +15365,6 @@
       "offersCount": 1,
       "minPrice": 29.99,
       "maxPrice": 29.99
-    },
-    {
-      "id": "parkside sega circolare tagli obliqui dotazione lama 210 mm sacchetto raccolta polveri utensile cambio",
-      "canonicalName": "parkside sega circolare tagli obliqui dotazione lama 210 mm sacchetto raccolta polveri utensile cambio",
-      "canonicalKey": "parkside sega circolare tagli obliqui dotazione lama 210 mm sacchetto raccolta polveri utensile cambio",
-      "quantity": null,
-      "aliases": [
-        "PARKSIDE Sega circolare per tagli obliqui In dotazione: lama da Ø 210 mm, sacchetto di raccolta delle polveri, utensile per cambio lama, utensile"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 48.49,
-      "maxPrice": 69
     },
     {
       "id": "parkside set accessori smerigliatrice|12pz",
@@ -16868,36 +15827,14 @@
         "multipack": null
       },
       "aliases": [
-        "Peperoni misti",
         "PEPERONI MISTI"
       ],
       "stores": [
-        "Lidl",
         "PENNY"
       ],
-      "offersCount": 2,
-      "minPrice": 1.69,
+      "offersCount": 1,
+      "minPrice": 1.79,
       "maxPrice": 1.79
-    },
-    {
-      "id": "pepsi|1750ml",
-      "canonicalName": "pepsi",
-      "canonicalKey": "pepsi|1750ml",
-      "quantity": {
-        "value": 1750,
-        "unit": "ml",
-        "label": "1,75 L",
-        "multipack": null
-      },
-      "aliases": [
-        "PEPSI"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 1.11,
-      "maxPrice": 1.49
     },
     {
       "id": "pepsi|3500ml",
@@ -16918,36 +15855,6 @@
       "offersCount": 1,
       "minPrice": 1.98,
       "maxPrice": 1.98
-    },
-    {
-      "id": "performance dispositivo",
-      "canonicalName": "performance dispositivo",
-      "canonicalKey": "performance dispositivo",
-      "quantity": null,
-      "aliases": [
-        "PERFORMANCE Dispositivo di"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 27.99,
-      "maxPrice": 27.99
-    },
-    {
-      "id": "performance rifilatore ricaricabile adatto comuni frese albero mm numero giri vuoto 13000 min",
-      "canonicalName": "performance rifilatore ricaricabile adatto comuni frese albero mm numero giri vuoto 13000 min",
-      "canonicalKey": "performance rifilatore ricaricabile adatto comuni frese albero mm numero giri vuoto 13000 min",
-      "quantity": null,
-      "aliases": [
-        "PERFORMANCE Rifilatore ricaricabile Adatto per le comuni frese con albero da 6 o 8 mm Numero di giri a vuoto: 13000 min-¹"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 27.99,
-      "maxPrice": 27.99
     },
     {
       "id": "performance seghetto pendolo ricaricabile numero corse 800 3800 min livelli max profondita taglio",
@@ -17410,26 +16317,6 @@
       "maxPrice": 3.49
     },
     {
-      "id": "pizzetta|142g",
-      "canonicalName": "pizzetta",
-      "canonicalKey": "pizzetta|142g",
-      "quantity": {
-        "value": 142,
-        "unit": "g",
-        "label": "142 g",
-        "multipack": null
-      },
-      "aliases": [
-        "Pizzetta"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 0.95,
-      "maxPrice": 0.95
-    },
-    {
       "id": "platycodon",
       "canonicalName": "platycodon",
       "canonicalKey": "platycodon",
@@ -17443,21 +16330,6 @@
       "offersCount": 1,
       "minPrice": 1.49,
       "maxPrice": 1.49
-    },
-    {
-      "id": "playtive casa bambole",
-      "canonicalName": "playtive casa bambole",
-      "canonicalKey": "playtive casa bambole",
-      "quantity": null,
-      "aliases": [
-        "PLAYTIVE Casa delle bambole"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 29.49,
-      "maxPrice": 29.49
     },
     {
       "id": "poco ambiente luminoso interno esterno conifere",
@@ -18840,26 +17712,6 @@
       "maxPrice": 5.99
     },
     {
-      "id": "salumeo pancetta dolce cubetti|200g",
-      "canonicalName": "salumeo pancetta dolce cubetti",
-      "canonicalKey": "salumeo pancetta dolce cubetti|200g",
-      "quantity": {
-        "value": 200,
-        "unit": "g",
-        "label": "200 g",
-        "multipack": null
-      },
-      "aliases": [
-        "SALUMEO Pancetta dolce a cubetti"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 0.99,
-      "maxPrice": 0.99
-    },
-    {
       "id": "salumi murru salsiccia sarda cilindrica|360g",
       "canonicalName": "salumi murru salsiccia sarda cilindrica",
       "canonicalKey": "salumi murru salsiccia sarda cilindrica|360g",
@@ -18953,21 +17805,6 @@
       "offersCount": 2,
       "minPrice": 1.05,
       "maxPrice": 1.55
-    },
-    {
-      "id": "sanitas",
-      "canonicalName": "sanitas",
-      "canonicalKey": "sanitas",
-      "quantity": null,
-      "aliases": [
-        "SANITAS"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 9.99,
-      "maxPrice": 9.99
     },
     {
       "id": "sant anna approfittane ora acqua minerale naturale|12000ml",
@@ -19500,21 +18337,6 @@
       "maxPrice": 19.99
     },
     {
-      "id": "smartwares rilevatore fumo stanze dimensioni",
-      "canonicalName": "smartwares rilevatore fumo stanze dimensioni",
-      "canonicalKey": "smartwares rilevatore fumo stanze dimensioni",
-      "quantity": null,
-      "aliases": [
-        "SMARTWARES Rilevatore di fumo Per stanze di dimensioni"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 4.49,
-      "maxPrice": 4.49
-    },
-    {
       "id": "snack day chips pepe rosa lime|150g",
       "canonicalName": "snack day chips pepe rosa lime",
       "canonicalKey": "snack day chips pepe rosa lime|150g",
@@ -19588,26 +18410,6 @@
       "offersCount": 1,
       "minPrice": 1.89,
       "maxPrice": 1.89
-    },
-    {
-      "id": "snack day tortilla chips salate chili|300g",
-      "canonicalName": "snack day tortilla chips salate chili",
-      "canonicalKey": "snack day tortilla chips salate chili|300g",
-      "quantity": {
-        "value": 300,
-        "unit": "g",
-        "label": "300 g",
-        "multipack": null
-      },
-      "aliases": [
-        "SNACK DAY Tortilla chips Salate o al gusto chili"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 0.95,
-      "maxPrice": 0.95
     },
     {
       "id": "snack parmareggio|85g",
@@ -20090,21 +18892,6 @@
       "maxPrice": 9.99
     },
     {
-      "id": "tagliata",
-      "canonicalName": "tagliata",
-      "canonicalKey": "tagliata",
-      "quantity": null,
-      "aliases": [
-        "Tagliata di"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 2.69,
-      "maxPrice": 2.69
-    },
-    {
       "id": "tagliata bovino adulto",
       "canonicalName": "tagliata bovino adulto",
       "canonicalKey": "tagliata bovino adulto",
@@ -20118,26 +18905,6 @@
       "offersCount": 1,
       "minPrice": 17.99,
       "maxPrice": 17.99
-    },
-    {
-      "id": "tagliata coppa suino marinata|250g",
-      "canonicalName": "tagliata coppa suino marinata",
-      "canonicalKey": "tagliata coppa suino marinata|250g",
-      "quantity": {
-        "value": 250,
-        "unit": "g",
-        "label": "250 g",
-        "multipack": null
-      },
-      "aliases": [
-        "Tagliata di coppa di suino marinata"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.99,
-      "maxPrice": 1.99
     },
     {
       "id": "tappetini assorbenti|10pz",
@@ -20178,26 +18945,6 @@
       "offersCount": 1,
       "minPrice": 3.19,
       "maxPrice": 3.19
-    },
-    {
-      "id": "tastino pane multicereali|500g",
-      "canonicalName": "tastino pane multicereali",
-      "canonicalKey": "tastino pane multicereali|500g",
-      "quantity": {
-        "value": 500,
-        "unit": "g",
-        "label": "500 g",
-        "multipack": null
-      },
-      "aliases": [
-        "TASTINO Pane multicereali"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 1.19,
-      "maxPrice": 1.75
     },
     {
       "id": "taverna giuseppe pizza margherita|960g",
@@ -20525,26 +19272,6 @@
       "maxPrice": 19.99
     },
     {
-      "id": "twix|350g",
-      "canonicalName": "twix",
-      "canonicalKey": "twix|350g",
-      "quantity": {
-        "value": 350,
-        "unit": "g",
-        "label": "350 g",
-        "multipack": 7
-      },
-      "aliases": [
-        "TWIX"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 2.69,
-      "maxPrice": 2.69
-    },
-    {
       "id": "ultimate speed",
       "canonicalName": "ultimate speed",
       "canonicalKey": "ultimate speed",
@@ -20690,21 +19417,6 @@
       "maxPrice": 4.99
     },
     {
-      "id": "vallericca rucola bio gia lavata prodotto fresco pronto condire",
-      "canonicalName": "vallericca rucola bio gia lavata prodotto fresco pronto condire",
-      "canonicalKey": "vallericca rucola bio gia lavata prodotto fresco pronto condire",
-      "quantity": null,
-      "aliases": [
-        "VALLERICCA Rucola Bio Già lavata Prodotto fresco, pronto da condire"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 0.69,
-      "maxPrice": 0.99
-    },
-    {
       "id": "vaschetta gelato gelizie|500g",
       "canonicalName": "vaschetta gelato gelizie",
       "canonicalKey": "vaschetta gelato gelizie|500g",
@@ -20773,41 +19485,6 @@
       "offersCount": 1,
       "minPrice": 1.19,
       "maxPrice": 1.19
-    },
-    {
-      "id": "vemondo bevanda base mandorla bio",
-      "canonicalName": "vemondo bevanda base mandorla bio",
-      "canonicalKey": "vemondo bevanda base mandorla bio",
-      "quantity": null,
-      "aliases": [
-        "VEMONDO Bevanda a base di mandorla bio"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.49,
-      "maxPrice": 1.49
-    },
-    {
-      "id": "vemondo hummus barbabietola curry|200g",
-      "canonicalName": "vemondo hummus barbabietola curry",
-      "canonicalKey": "vemondo hummus barbabietola curry|200g",
-      "quantity": {
-        "value": 200,
-        "unit": "g",
-        "label": "200 g",
-        "multipack": null
-      },
-      "aliases": [
-        "VEMONDO Hummus Barbabietola o Curry"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 0.99,
-      "maxPrice": 0.99
     },
     {
       "id": "vemondo polpettine vegetali classico pomodoro|160g",
@@ -21080,36 +19757,6 @@
       "maxPrice": 0.99
     },
     {
-      "id": "zoofari cuccia animali",
-      "canonicalName": "zoofari cuccia animali",
-      "canonicalKey": "zoofari cuccia animali",
-      "quantity": null,
-      "aliases": [
-        "ZOOFARI Cuccia per animali"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 4.49,
-      "maxPrice": 4.49
-    },
-    {
-      "id": "zoofari guinzaglio cani riavvolgibile",
-      "canonicalName": "zoofari guinzaglio cani riavvolgibile",
-      "canonicalKey": "zoofari guinzaglio cani riavvolgibile",
-      "quantity": null,
-      "aliases": [
-        "ZOOFARI Guinzaglio per cani riavvolgibile"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 3.99,
-      "maxPrice": 3.99
-    },
-    {
       "id": "zucca butternut",
       "canonicalName": "zucca butternut",
       "canonicalKey": "zucca butternut",
@@ -21123,21 +19770,6 @@
       "offersCount": 1,
       "minPrice": 0.99,
       "maxPrice": 0.99
-    },
-    {
-      "id": "zucchine",
-      "canonicalName": "zucchine",
-      "canonicalKey": "zucchine",
-      "quantity": null,
-      "aliases": [
-        "Zucchine"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.19,
-      "maxPrice": 1.19
     }
   ]
 }
