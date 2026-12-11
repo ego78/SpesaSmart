@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:51:06.693Z",
+  "generatedAt": "2026-12-11T21:58:08.654Z",
   "items": [
     {
       "id": "10 2026|150g",
@@ -2142,12 +2142,12 @@
       "maxPrice": 2.49
     },
     {
-      "id": "cassetto 23 cm cassetti 10 cien",
-      "canonicalName": "cassetto 23 cm cassetti 10 cien",
-      "canonicalKey": "cassetto 23 cm cassetti 10 cien",
+      "id": "cassetti 23 10 cm",
+      "canonicalName": "cassetti 23 10 cm",
+      "canonicalKey": "cassetti 23 10 cm",
       "quantity": null,
       "aliases": [
-        "cassetto: 23,5 x 14,9 x 4,2 cm 4 cassetti: 23,5 x 14,9 x 10,7 cm CIEN"
+        "4 cassetti: 23,5 x 14,9 x 10,7 cm"
       ],
       "stores": [
         "Lidl"
@@ -6698,6 +6698,26 @@
       "maxPrice": 1.99
     },
     {
+      "id": "favorina calendario dell avvento|75g",
+      "canonicalName": "favorina calendario dell avvento",
+      "canonicalKey": "favorina calendario dell avvento|75g",
+      "quantity": {
+        "value": 75,
+        "unit": "g",
+        "label": "75 g",
+        "multipack": null
+      },
+      "aliases": [
+        "FAVORINA Calendario dell’avvento"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 0.69,
+      "maxPrice": 0.69
+    },
+    {
       "id": "favorina cuori pan speziato ripieno|300g",
       "canonicalName": "favorina cuori pan speziato ripieno",
       "canonicalKey": "favorina cuori pan speziato ripieno|300g",
@@ -7469,8 +7489,8 @@
         "Lidl"
       ],
       "offersCount": 1,
-      "minPrice": 7.99,
-      "maxPrice": 7.99
+      "minPrice": 6.99,
+      "maxPrice": 6.99
     },
     {
       "id": "favorina tartufi cacao|250g",
@@ -9249,26 +9269,6 @@
       "offersCount": 3,
       "minPrice": 6.99,
       "maxPrice": 14.99
-    },
-    {
-      "id": "livarno dispenser sapone disinfettante sensore|330ml",
-      "canonicalName": "livarno dispenser sapone disinfettante sensore",
-      "canonicalKey": "livarno dispenser sapone disinfettante sensore|330ml",
-      "quantity": {
-        "value": 330,
-        "unit": "ml",
-        "label": "330 ml",
-        "multipack": null
-      },
-      "aliases": [
-        "LIVARNO Dispenser di sapone o disinfettante con sensore"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 9.99,
-      "maxPrice": 9.99
     },
     {
       "id": "livarno gnomo natalizio led altezza 56 60 cm",
