@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:08:26.654Z",
+  "generatedAt": "2026-12-16T15:58:32.895Z",
   "items": [
     {
       "id": "1 pezzo 1 x 10 m|2pz",
@@ -130,6 +130,21 @@
       "offersCount": 1,
       "minPrice": 1.79,
       "maxPrice": 1.79
+    },
+    {
+      "id": "17 12 27",
+      "canonicalName": "17 12 27",
+      "canonicalKey": "17 12 27",
+      "quantity": null,
+      "aliases": [
+        "Dal 17/12 al 27/12"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 5.49,
+      "maxPrice": 5.49
     },
     {
       "id": "17 rispetto 2025|75g",
@@ -4652,8 +4667,8 @@
       "stores": [
         "Lidl"
       ],
-      "offersCount": 1,
-      "minPrice": 2.99,
+      "offersCount": 2,
+      "minPrice": 2.29,
       "maxPrice": 2.99
     },
     {
@@ -5190,6 +5205,21 @@
       "offersCount": 1,
       "minPrice": 2.19,
       "maxPrice": 2.19
+    },
+    {
+      "id": "deluxe filetti acciughe all olio oliva",
+      "canonicalName": "deluxe filetti acciughe all olio oliva",
+      "canonicalKey": "deluxe filetti acciughe all olio oliva",
+      "quantity": null,
+      "aliases": [
+        "DELUXE Filetti di acciughe All'olio di oliva"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 5.99,
+      "maxPrice": 5.99
     },
     {
       "id": "deluxe filetti acciughe all olio oliva|126g",
@@ -6935,8 +6965,8 @@
       "stores": [
         "Lidl"
       ],
-      "offersCount": 1,
-      "minPrice": 9.99,
+      "offersCount": 2,
+      "minPrice": 7.99,
       "maxPrice": 9.99
     },
     {
@@ -6998,6 +7028,21 @@
       "offersCount": 1,
       "minPrice": 2.79,
       "maxPrice": 2.79
+    },
+    {
+      "id": "deluxe salse senapate pere fichi clementine",
+      "canonicalName": "deluxe salse senapate pere fichi clementine",
+      "canonicalKey": "deluxe salse senapate pere fichi clementine",
+      "quantity": null,
+      "aliases": [
+        "DELUXE Salse senapate Pere, fichi e clementine"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 1.49,
+      "maxPrice": 1.49
     },
     {
       "id": "deluxe saute mare|500g",
@@ -7085,8 +7130,8 @@
       "stores": [
         "Lidl"
       ],
-      "offersCount": 1,
-      "minPrice": 2.49,
+      "offersCount": 2,
+      "minPrice": 1.99,
       "maxPrice": 2.49
     },
     {
@@ -7200,8 +7245,8 @@
       "stores": [
         "Lidl"
       ],
-      "offersCount": 1,
-      "minPrice": 2.99,
+      "offersCount": 2,
+      "minPrice": 2.29,
       "maxPrice": 2.99
     },
     {
@@ -11980,26 +12025,6 @@
       "maxPrice": 4.99
     },
     {
-      "id": "lidl plus favorina pandoro gocce cioccolato|750g",
-      "canonicalName": "lidl plus favorina pandoro gocce cioccolato",
-      "canonicalKey": "lidl plus favorina pandoro gocce cioccolato|750g",
-      "quantity": {
-        "value": 750,
-        "unit": "g",
-        "label": "750 g",
-        "multipack": null
-      },
-      "aliases": [
-        "Con Lidl Plus FAVORINA Pandoro con gocce di cioccolato"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 4.49,
-      "maxPrice": 4.49
-    },
-    {
       "id": "lidl plus hamburger tacchino",
       "canonicalName": "lidl plus hamburger tacchino",
       "canonicalKey": "lidl plus hamburger tacchino",
@@ -16734,13 +16759,13 @@
       "maxPrice": 5.99
     },
     {
-      "id": "pocket coffee|400g",
+      "id": "pocket coffee|225g",
       "canonicalName": "pocket coffee",
-      "canonicalKey": "pocket coffee|400g",
+      "canonicalKey": "pocket coffee|225g",
       "quantity": {
-        "value": 400,
+        "value": 225,
         "unit": "g",
-        "label": "400 g",
+        "label": "225 g",
         "multipack": null
       },
       "aliases": [
@@ -17799,7 +17824,7 @@
       "stores": [
         "Lidl"
       ],
-      "offersCount": 3,
+      "offersCount": 2,
       "minPrice": 4.99,
       "maxPrice": 5.99
     },
@@ -17819,9 +17844,29 @@
       "stores": [
         "Lidl"
       ],
-      "offersCount": 1,
+      "offersCount": 2,
       "minPrice": 4.49,
-      "maxPrice": 4.49
+      "maxPrice": 4.99
+    },
+    {
+      "id": "rispetto 2025|215g",
+      "canonicalName": "rispetto 2025",
+      "canonicalKey": "rispetto 2025|215g",
+      "quantity": {
+        "value": 215,
+        "unit": "g",
+        "label": "215 g",
+        "multipack": null
+      },
+      "aliases": [
+        "rispetto al 2025"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 3.99,
+      "maxPrice": 3.99
     },
     {
       "id": "rispetto 2025|300g",
