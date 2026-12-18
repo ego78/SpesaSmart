@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-17T11:40:54.688Z",
+  "generatedAt": "2026-12-18T11:18:21.643Z",
   "items": [
+    {
+      "id": "04 rispetto 2025|500g",
+      "canonicalName": "04 rispetto 2025",
+      "canonicalKey": "04 rispetto 2025|500g",
+      "quantity": {
+        "value": 500,
+        "unit": "g",
+        "label": "500 g",
+        "multipack": null
+      },
+      "aliases": [
+        "-0.04€ rispetto al 2025"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 0.55,
+      "maxPrice": 0.55
+    },
     {
       "id": "1 pezzo 1 x 10 m|2pz",
       "canonicalName": "1 pezzo 1 x 10 m",
@@ -20,56 +40,6 @@
       "offersCount": 1,
       "minPrice": 5.99,
       "maxPrice": 5.99
-    },
-    {
-      "id": "10 2026|150g",
-      "canonicalName": "10 2026",
-      "canonicalKey": "10 2026|150g",
-      "quantity": {
-        "value": 150,
-        "unit": "g",
-        "label": "150 g",
-        "multipack": 6
-      },
-      "aliases": [
-        "Dal 5/10/2026"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.99,
-      "maxPrice": 1.99
-    },
-    {
-      "id": "10 2026 11",
-      "canonicalName": "10 2026 11",
-      "canonicalKey": "10 2026 11",
-      "quantity": null,
-      "aliases": [
-        "-4% Dal 5/10/2026 Dal 5/11/2026"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 7.99,
-      "maxPrice": 7.99
-    },
-    {
-      "id": "10 2026 19",
-      "canonicalName": "10 2026 19",
-      "canonicalKey": "10 2026 19",
-      "quantity": null,
-      "aliases": [
-        "-4% Dal 5/10/2026 -3% Dal 19/10/2026"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 2.19,
-      "maxPrice": 2.19
     },
     {
       "id": "15 rispetto 2025",
@@ -122,21 +92,6 @@
       "maxPrice": 1.39
     },
     {
-      "id": "19 10 2026",
-      "canonicalName": "19 10 2026",
-      "canonicalKey": "19 10 2026",
-      "quantity": null,
-      "aliases": [
-        "-3% Dal 19/10/2026"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.39,
-      "maxPrice": 1.39
-    },
-    {
       "id": "20 rispetto base milbona|500g",
       "canonicalName": "20 rispetto base milbona",
       "canonicalKey": "20 rispetto base milbona|500g",
@@ -155,6 +110,21 @@
       "offersCount": 1,
       "minPrice": 5.49,
       "maxPrice": 5.49
+    },
+    {
+      "id": "2025 chef select you pasta",
+      "canonicalName": "2025 chef select you pasta",
+      "canonicalKey": "2025 chef select you pasta",
+      "quantity": null,
+      "aliases": [
+        "al 2025 CHEF SELECT & YOU Pasta"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 0.95,
+      "maxPrice": 0.95
     },
     {
       "id": "24 rispetto base latteria|200ml",
@@ -445,46 +415,6 @@
       "offersCount": 1,
       "minPrice": 4.19,
       "maxPrice": 4.19
-    },
-    {
-      "id": "alesto noci macadamia tostate salate|125g",
-      "canonicalName": "alesto noci macadamia tostate salate",
-      "canonicalKey": "alesto noci macadamia tostate salate|125g",
-      "quantity": {
-        "value": 125,
-        "unit": "g",
-        "label": "125 g",
-        "multipack": null
-      },
-      "aliases": [
-        "ALESTO Noci Macadamia Tostate e salate"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 3.49,
-      "maxPrice": 3.49
-    },
-    {
-      "id": "alesto noci macadamia tostate salate 11 2026|125g",
-      "canonicalName": "alesto noci macadamia tostate salate 11 2026",
-      "canonicalKey": "alesto noci macadamia tostate salate 11 2026|125g",
-      "quantity": {
-        "value": 125,
-        "unit": "g",
-        "label": "125 g",
-        "multipack": null
-      },
-      "aliases": [
-        "ALESTO Noci Macadamia Tostate e salate Dal 2/11/2026"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 3.79,
-      "maxPrice": 3.79
     },
     {
       "id": "alesto pistacchi californiani tostati salati non|250g",
@@ -835,21 +765,6 @@
       "offersCount": 1,
       "minPrice": 3.49,
       "maxPrice": 3.49
-    },
-    {
-      "id": "antichi maestri mix formaggi duri ribassato",
-      "canonicalName": "antichi maestri mix formaggi duri ribassato",
-      "canonicalKey": "antichi maestri mix formaggi duri ribassato",
-      "quantity": null,
-      "aliases": [
-        "ANTICHI MAESTRI Mix di formaggi duri Ribassato"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.29,
-      "maxPrice": 1.29
     },
     {
       "id": "aperitivo enjoy spritz|750ml",
@@ -2137,46 +2052,6 @@
       "maxPrice": 1.49
     },
     {
-      "id": "certossa gran tramezzino|400g",
-      "canonicalName": "certossa gran tramezzino",
-      "canonicalKey": "certossa gran tramezzino|400g",
-      "quantity": {
-        "value": 400,
-        "unit": "g",
-        "label": "400 g",
-        "multipack": null
-      },
-      "aliases": [
-        "CERTOSSA Gran tramezzino"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.79,
-      "maxPrice": 1.79
-    },
-    {
-      "id": "certossa gran tramezzino 26 10 2026|400g",
-      "canonicalName": "certossa gran tramezzino 26 10 2026",
-      "canonicalKey": "certossa gran tramezzino 26 10 2026|400g",
-      "quantity": {
-        "value": 400,
-        "unit": "g",
-        "label": "400 g",
-        "multipack": null
-      },
-      "aliases": [
-        "CERTOSSA Gran tramezzino Dal 26/10/2026"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.89,
-      "maxPrice": 1.89
-    },
-    {
       "id": "chef select bocconcini mozzarella olive all ascolana|250g",
       "canonicalName": "chef select bocconcini mozzarella olive all ascolana",
       "canonicalKey": "chef select bocconcini mozzarella olive all ascolana|250g",
@@ -2305,6 +2180,26 @@
       "offersCount": 1,
       "minPrice": 1.35,
       "maxPrice": 1.35
+    },
+    {
+      "id": "chef select you kania pasta|250g",
+      "canonicalName": "chef select you kania pasta",
+      "canonicalKey": "chef select you kania pasta|250g",
+      "quantity": {
+        "value": 250,
+        "unit": "g",
+        "label": "250 g",
+        "multipack": null
+      },
+      "aliases": [
+        "CHEF SELECT & YOU KANIA Pasta"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 1.99,
+      "maxPrice": 1.99
     },
     {
       "id": "chitarra tastiera",
@@ -7543,6 +7438,21 @@
       "maxPrice": 2.99
     },
     {
+      "id": "fino 31 12",
+      "canonicalName": "fino 31 12",
+      "canonicalKey": "fino 31 12",
+      "quantity": null,
+      "aliases": [
+        "Fino al 31/12"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 2,
+      "minPrice": 1.99,
+      "maxPrice": 2.99
+    },
+    {
       "id": "fino 50|1500g",
       "canonicalName": "fino 50",
       "canonicalKey": "fino 50|1500g",
@@ -7766,6 +7676,21 @@
       "offersCount": 1,
       "minPrice": 2.99,
       "maxPrice": 2.99
+    },
+    {
+      "id": "freshona fagiolini finissimi",
+      "canonicalName": "freshona fagiolini finissimi",
+      "canonicalKey": "freshona fagiolini finissimi",
+      "quantity": null,
+      "aliases": [
+        "FRESHONA Fagiolini finissimi"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 2.19,
+      "maxPrice": 2.19
     },
     {
       "id": "fritto misto mare allegri sapori|300g",
@@ -8488,26 +8413,6 @@
       "maxPrice": 2.79
     },
     {
-      "id": "italiamo nodini ribassato mozzarella|200g",
-      "canonicalName": "italiamo nodini ribassato mozzarella",
-      "canonicalKey": "italiamo nodini ribassato mozzarella|200g",
-      "quantity": {
-        "value": 200,
-        "unit": "g",
-        "label": "200 g",
-        "multipack": null
-      },
-      "aliases": [
-        "ITALIAMO Nodini di Ribassato mozzarella"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.99,
-      "maxPrice": 1.99
-    },
-    {
       "id": "italiamo olio extra vergine oliva 100 italiano|750ml",
       "canonicalName": "italiamo olio extra vergine oliva 100 italiano",
       "canonicalKey": "italiamo olio extra vergine oliva 100 italiano|750ml",
@@ -8526,26 +8431,6 @@
       "offersCount": 3,
       "minPrice": 2.79,
       "maxPrice": 5.69
-    },
-    {
-      "id": "italiamo olio extravergine oliva 100 italiano|750ml",
-      "canonicalName": "italiamo olio extravergine oliva 100 italiano",
-      "canonicalKey": "italiamo olio extravergine oliva 100 italiano|750ml",
-      "quantity": {
-        "value": 750,
-        "unit": "ml",
-        "label": "750 ml",
-        "multipack": null
-      },
-      "aliases": [
-        "ITALIAMO Olio Extravergine d’oliva 100% italiano"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 5.75,
-      "maxPrice": 5.89
     },
     {
       "id": "italiamo olive leccino denocciolate olio extravergine oliva|120g",
@@ -8801,26 +8686,6 @@
       "offersCount": 1,
       "minPrice": 12.99,
       "maxPrice": 12.99
-    },
-    {
-      "id": "kinder kinderini|250g",
-      "canonicalName": "kinder kinderini",
-      "canonicalKey": "kinder kinderini|250g",
-      "quantity": {
-        "value": 250,
-        "unit": "g",
-        "label": "250 g",
-        "multipack": null
-      },
-      "aliases": [
-        "KINDER Kinderini"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 2.79,
-      "maxPrice": 2.79
     },
     {
       "id": "kinder pingui|120g",
@@ -9266,6 +9131,26 @@
       "offersCount": 1,
       "minPrice": 2.49,
       "maxPrice": 2.49
+    },
+    {
+      "id": "lidl plus kinder kinderini|250g",
+      "canonicalName": "lidl plus kinder kinderini",
+      "canonicalKey": "lidl plus kinder kinderini|250g",
+      "quantity": {
+        "value": 250,
+        "unit": "g",
+        "label": "250 g",
+        "multipack": null
+      },
+      "aliases": [
+        "Con Lidl Plus KINDER Kinderini"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 2.79,
+      "maxPrice": 2.79
     },
     {
       "id": "lidl plus latteria",
@@ -10455,61 +10340,6 @@
       "maxPrice": 5.49
     },
     {
-      "id": "milbona emmental ribassato grattugiato|250g",
-      "canonicalName": "milbona emmental ribassato grattugiato",
-      "canonicalKey": "milbona emmental ribassato grattugiato|250g",
-      "quantity": {
-        "value": 250,
-        "unit": "g",
-        "label": "250 g",
-        "multipack": null
-      },
-      "aliases": [
-        "MILBONA Emmental Ribassato grattugiato"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 2.45,
-      "maxPrice": 2.45
-    },
-    {
-      "id": "milbona formaggio fuso",
-      "canonicalName": "milbona formaggio fuso",
-      "canonicalKey": "milbona formaggio fuso",
-      "quantity": null,
-      "aliases": [
-        "MILBONA Formaggio fuso"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 1.59,
-      "maxPrice": 2.99
-    },
-    {
-      "id": "milbona formaggio fuso fettine ribassato senza lattosio|200g",
-      "canonicalName": "milbona formaggio fuso fettine ribassato senza lattosio",
-      "canonicalKey": "milbona formaggio fuso fettine ribassato senza lattosio|200g",
-      "quantity": {
-        "value": 200,
-        "unit": "g",
-        "label": "200 g",
-        "multipack": null
-      },
-      "aliases": [
-        "MILBONA Formaggio fuso a fettine Ribassato Senza lattosio"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.49,
-      "maxPrice": 1.49
-    },
-    {
       "id": "mini carrello trasporto",
       "canonicalName": "mini carrello trasporto",
       "canonicalKey": "mini carrello trasporto",
@@ -10595,81 +10425,6 @@
       "offersCount": 3,
       "minPrice": 2.49,
       "maxPrice": 3.99
-    },
-    {
-      "id": "mister choc ovetti cioccolato|200g",
-      "canonicalName": "mister choc ovetti cioccolato",
-      "canonicalKey": "mister choc ovetti cioccolato|200g",
-      "quantity": {
-        "value": 200,
-        "unit": "g",
-        "label": "200 g",
-        "multipack": null
-      },
-      "aliases": [
-        "MISTER CHOC Ovetti di cioccolato"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 2.09,
-      "maxPrice": 2.09
-    },
-    {
-      "id": "mister choc ovetti cioccolato 12 10 2026|200g",
-      "canonicalName": "mister choc ovetti cioccolato 12 10 2026",
-      "canonicalKey": "mister choc ovetti cioccolato 12 10 2026|200g",
-      "quantity": {
-        "value": 200,
-        "unit": "g",
-        "label": "200 g",
-        "multipack": null
-      },
-      "aliases": [
-        "MISTER CHOC Ovetti di cioccolato Dal 12/10/2026"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 2.49,
-      "maxPrice": 2.49
-    },
-    {
-      "id": "mister choc ribassato boero ciliegia liquore|800g",
-      "canonicalName": "mister choc ribassato boero ciliegia liquore",
-      "canonicalKey": "mister choc ribassato boero ciliegia liquore|800g",
-      "quantity": {
-        "value": 800,
-        "unit": "g",
-        "label": "800 g",
-        "multipack": null
-      },
-      "aliases": [
-        "MISTER CHOC Ribassato Boero ciliegia al liquore"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 6.99,
-      "maxPrice": 6.99
-    },
-    {
-      "id": "mister choc ribassato praline assortite",
-      "canonicalName": "mister choc ribassato praline assortite",
-      "canonicalKey": "mister choc ribassato praline assortite",
-      "quantity": null,
-      "aliases": [
-        "MISTER CHOC Ribassato Praline Assortite"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 5.85,
-      "maxPrice": 5.85
     },
     {
       "id": "mon amour ammorbidente blu mare|3000ml",
@@ -11227,6 +10982,26 @@
       "maxPrice": 12.99
     },
     {
+      "id": "ocean sea code mazzancolle guscio|350g",
+      "canonicalName": "ocean sea code mazzancolle guscio",
+      "canonicalKey": "ocean sea code mazzancolle guscio|350g",
+      "quantity": {
+        "value": 350,
+        "unit": "g",
+        "label": "350 g",
+        "multipack": null
+      },
+      "aliases": [
+        "OCEAN SEA Code di mazzancolle con guscio"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 2,
+      "minPrice": 6.49,
+      "maxPrice": 6.99
+    },
+    {
       "id": "ocean sea filetti merluzzo atlantico xxl|200g",
       "canonicalName": "ocean sea filetti merluzzo atlantico xxl",
       "canonicalKey": "ocean sea filetti merluzzo atlantico xxl|200g",
@@ -11245,26 +11020,6 @@
       "offersCount": 1,
       "minPrice": 7.49,
       "maxPrice": 7.49
-    },
-    {
-      "id": "ocean sea filetti ribassato platessa|450g",
-      "canonicalName": "ocean sea filetti ribassato platessa",
-      "canonicalKey": "ocean sea filetti ribassato platessa|450g",
-      "quantity": {
-        "value": 450,
-        "unit": "g",
-        "label": "450 g",
-        "multipack": null
-      },
-      "aliases": [
-        "OCEAN SEA Filetti Ribassato di platessa"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 7.29,
-      "maxPrice": 7.29
     },
     {
       "id": "ocean sea gamberi argentini interi|800g",
@@ -13287,32 +13042,32 @@
       "maxPrice": 2.15
     },
     {
-      "id": "ribassato etto pollo intero",
-      "canonicalName": "ribassato etto pollo intero",
-      "canonicalKey": "ribassato etto pollo intero",
+      "id": "ribassato 04 rispetto 2025",
+      "canonicalName": "ribassato 04 rispetto 2025",
+      "canonicalKey": "ribassato 04 rispetto 2025",
       "quantity": null,
       "aliases": [
-        "Ribassato etto di pollo intero"
+        "Ribassato -0.04€ rispetto al 2025 Ribassato rispetto"
       ],
       "stores": [
         "Lidl"
       ],
       "offersCount": 1,
-      "minPrice": 7.99,
-      "maxPrice": 7.99
+      "minPrice": 0.59,
+      "maxPrice": 0.59
     },
     {
-      "id": "ribassato fusi pollo|800g",
-      "canonicalName": "ribassato fusi pollo",
-      "canonicalKey": "ribassato fusi pollo|800g",
+      "id": "ribassato 20 rispetto 2025|300g",
+      "canonicalName": "ribassato 20 rispetto 2025",
+      "canonicalKey": "ribassato 20 rispetto 2025|300g",
       "quantity": {
-        "value": 800,
+        "value": 300,
         "unit": "g",
-        "label": "800 g",
+        "label": "300 g",
         "multipack": null
       },
       "aliases": [
-        "Ribassato Fusi di pollo"
+        "Ribassato -20% rispetto al 2025"
       ],
       "stores": [
         "Lidl"
@@ -13320,6 +13075,271 @@
       "offersCount": 1,
       "minPrice": 3.99,
       "maxPrice": 3.99
+    },
+    {
+      "id": "ribassato italiamo olio extra vergine rispetto 2025 oliva|750ml",
+      "canonicalName": "ribassato italiamo olio extra vergine rispetto 2025 oliva",
+      "canonicalKey": "ribassato italiamo olio extra vergine rispetto 2025 oliva|750ml",
+      "quantity": {
+        "value": 750,
+        "unit": "ml",
+        "label": "750 ml",
+        "multipack": null
+      },
+      "aliases": [
+        "Ribassato ITALIAMO Olio Extra Vergine rispetto al 2025 di oliva"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 2,
+      "minPrice": 4.99,
+      "maxPrice": 7.29
+    },
+    {
+      "id": "ribassato rispetto 2025",
+      "canonicalName": "ribassato rispetto 2025",
+      "canonicalKey": "ribassato rispetto 2025",
+      "quantity": null,
+      "aliases": [
+        "Ribassato rispetto al 2025"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 29,
+      "minPrice": 0.85,
+      "maxPrice": 18.99
+    },
+    {
+      "id": "ribassato rispetto 2025|250g",
+      "canonicalName": "ribassato rispetto 2025",
+      "canonicalKey": "ribassato rispetto 2025|250g",
+      "quantity": {
+        "value": 250,
+        "unit": "g",
+        "label": "250 g",
+        "multipack": null
+      },
+      "aliases": [
+        "Ribassato rispetto al 2025"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 2,
+      "minPrice": 1.79,
+      "maxPrice": 3.19
+    },
+    {
+      "id": "ribassato rispetto 2025|500ml",
+      "canonicalName": "ribassato rispetto 2025",
+      "canonicalKey": "ribassato rispetto 2025|500ml",
+      "quantity": {
+        "value": 500,
+        "unit": "ml",
+        "label": "500 ml",
+        "multipack": null
+      },
+      "aliases": [
+        "Ribassato rispetto al 2025"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 2,
+      "minPrice": 0.99,
+      "maxPrice": 1.89
+    },
+    {
+      "id": "ribassato rispetto 2025|275g",
+      "canonicalName": "ribassato rispetto 2025",
+      "canonicalKey": "ribassato rispetto 2025|275g",
+      "quantity": {
+        "value": 275,
+        "unit": "g",
+        "label": "275 g",
+        "multipack": null
+      },
+      "aliases": [
+        "Ribassato rispetto al 2025"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 0.89,
+      "maxPrice": 0.89
+    },
+    {
+      "id": "ribassato rispetto 2025|300g",
+      "canonicalName": "ribassato rispetto 2025",
+      "canonicalKey": "ribassato rispetto 2025|300g",
+      "quantity": {
+        "value": 300,
+        "unit": "g",
+        "label": "300 g",
+        "multipack": null
+      },
+      "aliases": [
+        "Ribassato rispetto al 2025"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 2.69,
+      "maxPrice": 2.69
+    },
+    {
+      "id": "ribassato rispetto 2025|500g",
+      "canonicalName": "ribassato rispetto 2025",
+      "canonicalKey": "ribassato rispetto 2025|500g",
+      "quantity": {
+        "value": 500,
+        "unit": "g",
+        "label": "500 g",
+        "multipack": null
+      },
+      "aliases": [
+        "Ribassato rispetto al 2025"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 2,
+      "minPrice": 3.99,
+      "maxPrice": 4.49
+    },
+    {
+      "id": "ribassato rispetto 2025|250ml",
+      "canonicalName": "ribassato rispetto 2025",
+      "canonicalKey": "ribassato rispetto 2025|250ml",
+      "quantity": {
+        "value": 250,
+        "unit": "ml",
+        "label": "250 ml",
+        "multipack": null
+      },
+      "aliases": [
+        "Ribassato rispetto al 2025"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 1.29,
+      "maxPrice": 1.29
+    },
+    {
+      "id": "ribassato rispetto 2025|200g",
+      "canonicalName": "ribassato rispetto 2025",
+      "canonicalKey": "ribassato rispetto 2025|200g",
+      "quantity": {
+        "value": 200,
+        "unit": "g",
+        "label": "200 g",
+        "multipack": null
+      },
+      "aliases": [
+        "Ribassato rispetto al 2025"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 2,
+      "minPrice": 2.89,
+      "maxPrice": 3.49
+    },
+    {
+      "id": "ribassato rispetto 2025|190g",
+      "canonicalName": "ribassato rispetto 2025",
+      "canonicalKey": "ribassato rispetto 2025|190g",
+      "quantity": {
+        "value": 190,
+        "unit": "g",
+        "label": "190 g",
+        "multipack": null
+      },
+      "aliases": [
+        "Ribassato rispetto al 2025"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 3.29,
+      "maxPrice": 3.29
+    },
+    {
+      "id": "ribassato rispetto 2025 freshona fagiolini finissimi",
+      "canonicalName": "ribassato rispetto 2025 freshona fagiolini finissimi",
+      "canonicalKey": "ribassato rispetto 2025 freshona fagiolini finissimi",
+      "quantity": null,
+      "aliases": [
+        "Ribassato rispetto al 2025 FRESHONA Fagiolini finissimi"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 1.95,
+      "maxPrice": 1.95
+    },
+    {
+      "id": "ribassato rispetto 2025 gastronomia",
+      "canonicalName": "ribassato rispetto 2025 gastronomia",
+      "canonicalKey": "ribassato rispetto 2025 gastronomia",
+      "quantity": null,
+      "aliases": [
+        "Ribassato rispetto al 2025 GASTRONOMIA"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 5.29,
+      "maxPrice": 5.29
+    },
+    {
+      "id": "ribassato rispetto 2025 gastronomia mare|180g",
+      "canonicalName": "ribassato rispetto 2025 gastronomia mare",
+      "canonicalKey": "ribassato rispetto 2025 gastronomia mare|180g",
+      "quantity": {
+        "value": 180,
+        "unit": "g",
+        "label": "180 g",
+        "multipack": null
+      },
+      "aliases": [
+        "Ribassato rispetto al 2025 GASTRONOMIA DI MARE Ribassato"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 4.79,
+      "maxPrice": 4.79
+    },
+    {
+      "id": "ribassato rispetto 2025 gastronomia mare salmone|200g",
+      "canonicalName": "ribassato rispetto 2025 gastronomia mare salmone",
+      "canonicalKey": "ribassato rispetto 2025 gastronomia mare salmone|200g",
+      "quantity": {
+        "value": 200,
+        "unit": "g",
+        "label": "200 g",
+        "multipack": null
+      },
+      "aliases": [
+        "Ribassato rispetto al 2025 GASTRONOMIA DI MARE Salmone"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 4.99,
+      "maxPrice": 4.99
     },
     {
       "id": "riso basmati penny|1000g",
@@ -13362,6 +13382,21 @@
       "maxPrice": 1.59
     },
     {
+      "id": "rispetto 2025",
+      "canonicalName": "rispetto 2025",
+      "canonicalKey": "rispetto 2025",
+      "quantity": null,
+      "aliases": [
+        "rispetto al 2025"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 2,
+      "minPrice": 5.99,
+      "maxPrice": 19.99
+    },
+    {
       "id": "rispetto 2025|250g",
       "canonicalName": "rispetto 2025",
       "canonicalKey": "rispetto 2025|250g",
@@ -13400,21 +13435,6 @@
       "offersCount": 2,
       "minPrice": 2.49,
       "maxPrice": 2.99
-    },
-    {
-      "id": "rispetto 2025",
-      "canonicalName": "rispetto 2025",
-      "canonicalKey": "rispetto 2025",
-      "quantity": null,
-      "aliases": [
-        "rispetto al 2025"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 5.99,
-      "maxPrice": 5.99
     },
     {
       "id": "rispetto 2025|215g",
@@ -14647,26 +14667,6 @@
       "maxPrice": 24.99
     },
     {
-      "id": "snack day petali patate multipack|150g",
-      "canonicalName": "snack day petali patate multipack",
-      "canonicalKey": "snack day petali patate multipack|150g",
-      "quantity": {
-        "value": 150,
-        "unit": "g",
-        "label": "150 g",
-        "multipack": 6
-      },
-      "aliases": [
-        "SNACK DAY Petali di patate multipack"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.89,
-      "maxPrice": 1.89
-    },
-    {
       "id": "snack parmareggio|85g",
       "canonicalName": "snack parmareggio",
       "canonicalKey": "snack parmareggio|85g",
@@ -14809,21 +14809,6 @@
       "maxPrice": 2.99
     },
     {
-      "id": "straccetti",
-      "canonicalName": "straccetti",
-      "canonicalKey": "straccetti",
-      "quantity": null,
-      "aliases": [
-        "Straccetti"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 4.39,
-      "maxPrice": 4.39
-    },
-    {
       "id": "straccetti bovino panati",
       "canonicalName": "straccetti bovino panati",
       "canonicalKey": "straccetti bovino panati",
@@ -14837,26 +14822,6 @@
       "offersCount": 1,
       "minPrice": 15.99,
       "maxPrice": 15.99
-    },
-    {
-      "id": "straccetti ribassato petto pollo|400g",
-      "canonicalName": "straccetti ribassato petto pollo",
-      "canonicalKey": "straccetti ribassato petto pollo|400g",
-      "quantity": {
-        "value": 400,
-        "unit": "g",
-        "label": "400 g",
-        "multipack": null
-      },
-      "aliases": [
-        "Straccetti Ribassato di petto di pollo"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 4.19,
-      "maxPrice": 4.19
     },
     {
       "id": "strenna",
@@ -15512,6 +15477,26 @@
       "offersCount": 1,
       "minPrice": 2.49,
       "maxPrice": 2.49
+    },
+    {
+      "id": "vino nobile montepulciano docg 13 vol|750ml",
+      "canonicalName": "vino nobile montepulciano docg 13 vol",
+      "canonicalKey": "vino nobile montepulciano docg 13 vol|750ml",
+      "quantity": {
+        "value": 750,
+        "unit": "ml",
+        "label": "750 ml",
+        "multipack": null
+      },
+      "aliases": [
+        "Vino Nobile di Montepulciano DOCG 13.5% Vol."
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 2,
+      "minPrice": 5.89,
+      "maxPrice": 6.29
     },
     {
       "id": "w5 all lavastoviglie|1pz",
