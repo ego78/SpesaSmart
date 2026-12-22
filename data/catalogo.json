@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:58:04.545Z",
+  "generatedAt": "2026-12-22T12:40:32.915Z",
   "items": [
     {
       "id": "04 rispetto 2025|500g",
@@ -92,9 +92,9 @@
       "maxPrice": 1.39
     },
     {
-      "id": "20 rispetto base milbona|500g",
-      "canonicalName": "20 rispetto base milbona",
-      "canonicalKey": "20 rispetto base milbona|500g",
+      "id": "20 rispetto base|500g",
+      "canonicalName": "20 rispetto base",
+      "canonicalKey": "20 rispetto base|500g",
       "quantity": {
         "value": 500,
         "unit": "g",
@@ -102,7 +102,7 @@
         "multipack": null
       },
       "aliases": [
-        "-20% rispetto al Formato Base MILBONA Formato"
+        "-20% rispetto al Formato Base"
       ],
       "stores": [
         "Lidl"
@@ -127,9 +127,9 @@
       "maxPrice": 0.95
     },
     {
-      "id": "24 rispetto base latteria|200ml",
-      "canonicalName": "24 rispetto base latteria",
-      "canonicalKey": "24 rispetto base latteria|200ml",
+      "id": "24 rispetto base|200ml",
+      "canonicalName": "24 rispetto base",
+      "canonicalKey": "24 rispetto base|200ml",
       "quantity": {
         "value": 200,
         "unit": "ml",
@@ -137,7 +137,7 @@
         "multipack": null
       },
       "aliases": [
-        "-24% rispetto al Formato Base LATTERIA Formato"
+        "-24% rispetto al Formato Base"
       ],
       "stores": [
         "Lidl"
@@ -1142,14 +1142,15 @@
       "canonicalKey": "atmosfera natale",
       "quantity": null,
       "aliases": [
-        "Atmosfera di Natale"
+        "Atmosfera di Natale",
+        "Atmosfera di Natale Alla"
       ],
       "stores": [
         "Lidl"
       ],
-      "offersCount": 1,
+      "offersCount": 3,
       "minPrice": 13.99,
-      "maxPrice": 13.99
+      "maxPrice": 15.99
     },
     {
       "id": "austo romagna doc sangiovese appassimento 14 vol|750ml",
@@ -2432,6 +2433,21 @@
       "maxPrice": 2.59
     },
     {
+      "id": "colgate",
+      "canonicalName": "colgate",
+      "canonicalKey": "colgate",
+      "quantity": null,
+      "aliases": [
+        "COLGATE"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 2,
+      "minPrice": 2.99,
+      "maxPrice": 3.59
+    },
+    {
       "id": "colgate dentifricio premium|75ml",
       "canonicalName": "colgate dentifricio premium",
       "canonicalKey": "colgate dentifricio premium|75ml",
@@ -3095,6 +3111,26 @@
       "offersCount": 1,
       "minPrice": 0.79,
       "maxPrice": 0.79
+    },
+    {
+      "id": "dash caps lavastoviglie sanremo|60pz",
+      "canonicalName": "dash caps lavastoviglie sanremo",
+      "canonicalKey": "dash caps lavastoviglie sanremo|60pz",
+      "quantity": {
+        "value": 60,
+        "unit": "pz",
+        "label": "60 pz",
+        "multipack": null
+      },
+      "aliases": [
+        "DASH Caps Lavastoviglie Sanremo 3 in 1"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 13.69,
+      "maxPrice": 13.69
     },
     {
       "id": "dash pods",
@@ -7823,24 +7859,9 @@
       "stores": [
         "Lidl"
       ],
-      "offersCount": 2,
+      "offersCount": 1,
       "minPrice": 2.79,
-      "maxPrice": 3.59
-    },
-    {
-      "id": "garnier hydra bomb maschera pelle secca allaconfezione lidl plus",
-      "canonicalName": "garnier hydra bomb maschera pelle secca allaconfezione lidl plus",
-      "canonicalKey": "garnier hydra bomb maschera pelle secca allaconfezione lidl plus",
-      "quantity": null,
-      "aliases": [
-        "GARNIER HYDRA BOMB Maschera per pelle secca Allaconfezione Con Lidl Plus"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 2,
-      "minPrice": 1.59,
-      "maxPrice": 1.99
+      "maxPrice": 2.79
     },
     {
       "id": "garnier olio colorazione permanente",
@@ -8743,6 +8764,26 @@
       "maxPrice": 1.39
     },
     {
+      "id": "lenor profumo bucato sanremo|195g",
+      "canonicalName": "lenor profumo bucato sanremo",
+      "canonicalKey": "lenor profumo bucato sanremo|195g",
+      "quantity": {
+        "value": 195,
+        "unit": "g",
+        "label": "195 g",
+        "multipack": null
+      },
+      "aliases": [
+        "LENOR Profumo Bucato Sanremo"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 3.99,
+      "maxPrice": 3.99
+    },
+    {
       "id": "lenticchie verdi kg salumiere zampone modena igp|900g",
       "canonicalName": "lenticchie verdi kg salumiere zampone modena igp",
       "canonicalKey": "lenticchie verdi kg salumiere zampone modena igp|900g",
@@ -9116,6 +9157,21 @@
       "offersCount": 1,
       "minPrice": 1.19,
       "maxPrice": 1.19
+    },
+    {
+      "id": "lidl plus garnier hydra bomb maschera pelle secca",
+      "canonicalName": "lidl plus garnier hydra bomb maschera pelle secca",
+      "canonicalKey": "lidl plus garnier hydra bomb maschera pelle secca",
+      "quantity": null,
+      "aliases": [
+        "Con Lidl Plus GARNIER HYDRA BOMB Maschera per pelle secca"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 1.59,
+      "maxPrice": 1.59
     },
     {
       "id": "lidl plus hamburger tacchino",
@@ -9673,6 +9729,26 @@
       "offersCount": 2,
       "minPrice": 0.95,
       "maxPrice": 12.99
+    },
+    {
+      "id": "lunedi 21 12|200g",
+      "canonicalName": "lunedi 21 12",
+      "canonicalKey": "lunedi 21 12|200g",
+      "quantity": {
+        "value": 200,
+        "unit": "g",
+        "label": "200 g",
+        "multipack": null
+      },
+      "aliases": [
+        "Da lunedì 21/12"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 3.79,
+      "maxPrice": 3.79
     },
     {
       "id": "lunedi 21 12 27",
@@ -10338,6 +10414,26 @@
       "offersCount": 1,
       "minPrice": 5.49,
       "maxPrice": 5.49
+    },
+    {
+      "id": "milbona burro xxl|500g",
+      "canonicalName": "milbona burro xxl",
+      "canonicalKey": "milbona burro xxl|500g",
+      "quantity": {
+        "value": 500,
+        "unit": "g",
+        "label": "500 g",
+        "multipack": null
+      },
+      "aliases": [
+        "MILBONA Burro XXL"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 6.9,
+      "maxPrice": 6.9
     },
     {
       "id": "mini carrello trasporto",
@@ -11217,6 +11313,21 @@
       "maxPrice": 1.99
     },
     {
+      "id": "pantene",
+      "canonicalName": "pantene",
+      "canonicalKey": "pantene",
+      "quantity": null,
+      "aliases": [
+        "PANTENE"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 2,
+      "minPrice": 3.99,
+      "maxPrice": 4.15
+    },
+    {
       "id": "pantene pro balsamo|230ml",
       "canonicalName": "pantene pro balsamo",
       "canonicalKey": "pantene pro balsamo|230ml",
@@ -11257,6 +11368,21 @@
       "maxPrice": 6.49
     },
     {
+      "id": "pantene pro olio maschera",
+      "canonicalName": "pantene pro olio maschera",
+      "canonicalKey": "pantene pro olio maschera",
+      "quantity": null,
+      "aliases": [
+        "PANTENE PRO-V Olio, maschera"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 6.49,
+      "maxPrice": 6.49
+    },
+    {
       "id": "pantene pro olio maschera balsamo cheratina|300ml",
       "canonicalName": "pantene pro olio maschera balsamo cheratina",
       "canonicalKey": "pantene pro olio maschera balsamo cheratina|300ml",
@@ -11274,7 +11400,7 @@
       ],
       "offersCount": 2,
       "minPrice": 4.89,
-      "maxPrice": 6.49
+      "maxPrice": 16.3
     },
     {
       "id": "pantene pro shampoo|300ml",
@@ -11815,6 +11941,66 @@
       "offersCount": 1,
       "minPrice": 1.98,
       "maxPrice": 1.98
+    },
+    {
+      "id": "pernigotti torroncini classici morbidi nocciole mandorle|117g",
+      "canonicalName": "pernigotti torroncini classici morbidi nocciole mandorle",
+      "canonicalKey": "pernigotti torroncini classici morbidi nocciole mandorle|117g",
+      "quantity": {
+        "value": 117,
+        "unit": "g",
+        "label": "117 g",
+        "multipack": null
+      },
+      "aliases": [
+        "PERNIGOTTI Torroncini Classici o morbidi nocciole e mandorle"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 2,
+      "minPrice": 1.99,
+      "maxPrice": 2.29
+    },
+    {
+      "id": "pernigotti torroncini morbidi agli agrumi cioccolato bianco nocciola mandorla|117g",
+      "canonicalName": "pernigotti torroncini morbidi agli agrumi cioccolato bianco nocciola mandorla",
+      "canonicalKey": "pernigotti torroncini morbidi agli agrumi cioccolato bianco nocciola mandorla|117g",
+      "quantity": {
+        "value": 117,
+        "unit": "g",
+        "label": "117 g",
+        "multipack": null
+      },
+      "aliases": [
+        "PERNIGOTTI Torroncini morbidi Agli agrumi e cioccolato bianco o nocciola e mandorla"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 2,
+      "minPrice": 1.99,
+      "maxPrice": 2.29
+    },
+    {
+      "id": "pernigotti torrone mandorle classico morbido|135g",
+      "canonicalName": "pernigotti torrone mandorle classico morbido",
+      "canonicalKey": "pernigotti torrone mandorle classico morbido|135g",
+      "quantity": {
+        "value": 135,
+        "unit": "g",
+        "label": "135 g",
+        "multipack": null
+      },
+      "aliases": [
+        "PERNIGOTTI Torrone con mandorle Classico o morbido"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 2.09,
+      "maxPrice": 2.09
     },
     {
       "id": "pesche nettarine natura cassetta|2000g",
@@ -14739,19 +14925,100 @@
       "maxPrice": 1.55
     },
     {
-      "id": "splendore natale",
-      "canonicalName": "splendore natale",
-      "canonicalKey": "splendore natale",
-      "quantity": null,
+      "id": "sperlari torroncini|200g",
+      "canonicalName": "sperlari torroncini",
+      "canonicalKey": "sperlari torroncini|200g",
+      "quantity": {
+        "value": 200,
+        "unit": "g",
+        "label": "200 g",
+        "multipack": null
+      },
       "aliases": [
-        "Splendore di Natale"
+        "SPERLARI Torroncini Assortiti"
       ],
       "stores": [
         "Lidl"
       ],
       "offersCount": 1,
+      "minPrice": 3.29,
+      "maxPrice": 3.29
+    },
+    {
+      "id": "sperlari torrone|200g",
+      "canonicalName": "sperlari torrone",
+      "canonicalKey": "sperlari torrone|200g",
+      "quantity": {
+        "value": 200,
+        "unit": "g",
+        "label": "200 g",
+        "multipack": null
+      },
+      "aliases": [
+        "SPERLARI Torrone Assortito"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 3.49,
+      "maxPrice": 3.49
+    },
+    {
+      "id": "sperlari torrone ricoperto|200g",
+      "canonicalName": "sperlari torrone ricoperto",
+      "canonicalKey": "sperlari torrone ricoperto|200g",
+      "quantity": {
+        "value": 200,
+        "unit": "g",
+        "label": "200 g",
+        "multipack": null
+      },
+      "aliases": [
+        "SPERLARI Torrone ricoperto Assortito"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 3.79,
+      "maxPrice": 3.79
+    },
+    {
+      "id": "splendore natale",
+      "canonicalName": "splendore natale",
+      "canonicalKey": "splendore natale",
+      "quantity": null,
+      "aliases": [
+        "Splendore di Natale",
+        "Splendore di Natale Alla"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 2,
       "minPrice": 16.99,
       "maxPrice": 16.99
+    },
+    {
+      "id": "spritz 10 vol|750ml",
+      "canonicalName": "spritz 10 vol",
+      "canonicalKey": "spritz 10 vol|750ml",
+      "quantity": {
+        "value": 750,
+        "unit": "ml",
+        "label": "750 ml",
+        "multipack": null
+      },
+      "aliases": [
+        "Spritz 8-10°C/8% Vol."
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 2,
+      "minPrice": 1.49,
+      "maxPrice": 1.95
     },
     {
       "id": "spumante prosecco millesimato doc|750ml",
@@ -14844,13 +15111,14 @@
       "canonicalKey": "strenna festa natale",
       "quantity": null,
       "aliases": [
+        "-7% Strenna Festa di Natale Alla",
         "Strenna Festa di Natale Alla"
       ],
       "stores": [
         "Lidl"
       ],
-      "offersCount": 1,
-      "minPrice": 16.99,
+      "offersCount": 3,
+      "minPrice": 15.99,
       "maxPrice": 16.99
     },
     {
@@ -14881,6 +15149,22 @@
       ],
       "offersCount": 1,
       "minPrice": 9.99,
+      "maxPrice": 9.99
+    },
+    {
+      "id": "strenna natale italiano",
+      "canonicalName": "strenna natale italiano",
+      "canonicalKey": "strenna natale italiano",
+      "quantity": null,
+      "aliases": [
+        "-5% Strenna Natale Italiano Alla",
+        "Strenna Natale Italiano Alla"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 2,
+      "minPrice": 8.99,
       "maxPrice": 9.99
     },
     {
@@ -15337,6 +15621,21 @@
       "offersCount": 1,
       "minPrice": 9.99,
       "maxPrice": 9.99
+    },
+    {
+      "id": "tua bellezza",
+      "canonicalName": "tua bellezza",
+      "canonicalKey": "tua bellezza",
+      "quantity": null,
+      "aliases": [
+        "per la tua bellezza"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 1.99,
+      "maxPrice": 1.99
     },
     {
       "id": "turbo smart sistema vileda",
