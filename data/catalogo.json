@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:40:32.915Z",
+  "generatedAt": "2026-12-23T12:18:20.565Z",
   "items": [
     {
       "id": "04 rispetto 2025|500g",
@@ -890,21 +890,6 @@
       "offersCount": 1,
       "minPrice": 4.59,
       "maxPrice": 4.59
-    },
-    {
-      "id": "approfittane ora gastronomia mare pagro eviscerato",
-      "canonicalName": "approfittane ora gastronomia mare pagro eviscerato",
-      "canonicalKey": "approfittane ora gastronomia mare pagro eviscerato",
-      "quantity": null,
-      "aliases": [
-        "Approfittane ora GASTRONOMIA DI MARE Pagro Eviscerato"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 17.99,
-      "maxPrice": 17.99
     },
     {
       "id": "approfittane ora mele golden dop val non|3000g",
@@ -6529,26 +6514,6 @@
       "maxPrice": 1.99
     },
     {
-      "id": "favorina calendario dell avvento|75g",
-      "canonicalName": "favorina calendario dell avvento",
-      "canonicalKey": "favorina calendario dell avvento|75g",
-      "quantity": {
-        "value": 75,
-        "unit": "g",
-        "label": "75 g",
-        "multipack": null
-      },
-      "aliases": [
-        "FAVORINA Calendario dell’avvento"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 0.69,
-      "maxPrice": 0.69
-    },
-    {
       "id": "favorina cuori pan speziato ripieno|300g",
       "canonicalName": "favorina cuori pan speziato ripieno",
       "canonicalKey": "favorina cuori pan speziato ripieno|300g",
@@ -6589,6 +6554,26 @@
       "maxPrice": 2.99
     },
     {
+      "id": "favorina dolcetti pan speziato ricoperti cioccolato|200g",
+      "canonicalName": "favorina dolcetti pan speziato ricoperti cioccolato",
+      "canonicalKey": "favorina dolcetti pan speziato ricoperti cioccolato|200g",
+      "quantity": {
+        "value": 200,
+        "unit": "g",
+        "label": "200 g",
+        "multipack": null
+      },
+      "aliases": [
+        "FAVORINA Dolcetti di pan speziato Ricoperti di cioccolato"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 2,
+      "minPrice": 1.49,
+      "maxPrice": 7.45
+    },
+    {
       "id": "favorina figure natalizie cioccolato latte diverse forme|125g",
       "canonicalName": "favorina figure natalizie cioccolato latte diverse forme",
       "canonicalKey": "favorina figure natalizie cioccolato latte diverse forme|125g",
@@ -6627,6 +6612,26 @@
       "offersCount": 1,
       "minPrice": 2.29,
       "maxPrice": 2.29
+    },
+    {
+      "id": "favorina frutta secca aromatizzata assortita|200g",
+      "canonicalName": "favorina frutta secca aromatizzata assortita",
+      "canonicalKey": "favorina frutta secca aromatizzata assortita|200g",
+      "quantity": {
+        "value": 200,
+        "unit": "g",
+        "label": "200 g",
+        "multipack": null
+      },
+      "aliases": [
+        "FAVORINA Frutta secca aromatizzata Assortita"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 2,
+      "minPrice": 2.49,
+      "maxPrice": 2.99
     },
     {
       "id": "favorina frutta secca pralinata ricoperta|200g",
@@ -6894,6 +6899,26 @@
       "maxPrice": 2.99
     },
     {
+      "id": "favorina pan speziato forma brezel|500g",
+      "canonicalName": "favorina pan speziato forma brezel",
+      "canonicalKey": "favorina pan speziato forma brezel|500g",
+      "quantity": {
+        "value": 500,
+        "unit": "g",
+        "label": "500 g",
+        "multipack": null
+      },
+      "aliases": [
+        "FAVORINA Pan speziato a forma di brezel"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 3.99,
+      "maxPrice": 3.99
+    },
+    {
       "id": "favorina pan speziato forma brezel stella cuore ricoperto cioccolato fondete latte|500g",
       "canonicalName": "favorina pan speziato forma brezel stella cuore ricoperto cioccolato fondete latte",
       "canonicalKey": "favorina pan speziato forma brezel stella cuore ricoperto cioccolato fondete latte|500g",
@@ -6964,8 +6989,8 @@
       "stores": [
         "Lidl"
       ],
-      "offersCount": 1,
-      "minPrice": 5.29,
+      "offersCount": 2,
+      "minPrice": 4.29,
       "maxPrice": 5.29
     },
     {
@@ -7917,6 +7942,21 @@
       "offersCount": 1,
       "minPrice": 7.49,
       "maxPrice": 7.49
+    },
+    {
+      "id": "gastronomia mare pagro eviscerato",
+      "canonicalName": "gastronomia mare pagro eviscerato",
+      "canonicalKey": "gastronomia mare pagro eviscerato",
+      "quantity": null,
+      "aliases": [
+        "GASTRONOMIA DI MARE Pagro Eviscerato"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 13.99,
+      "maxPrice": 13.99
     },
     {
       "id": "gelato caramello salato nocciola cacao gelizie|300g",
@@ -10858,9 +10898,9 @@
       "stores": [
         "Lidl"
       ],
-      "offersCount": 6,
+      "offersCount": 7,
       "minPrice": 1.49,
-      "maxPrice": 5.99
+      "maxPrice": 17.99
     },
     {
       "id": "novita|250g",
