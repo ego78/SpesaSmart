@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:25:37.117Z",
+  "generatedAt": "2026-12-25T12:11:08.143Z",
   "items": [
     {
       "id": "04 rispetto 2025|500g",
@@ -1592,26 +1592,6 @@
       "maxPrice": 2.29
     },
     {
-      "id": "approfittane kitekat ora cibo gatti simpatica canaglia|2040g",
-      "canonicalName": "approfittane kitekat ora cibo gatti simpatica canaglia",
-      "canonicalKey": "approfittane kitekat ora cibo gatti simpatica canaglia|2040g",
-      "quantity": {
-        "value": 2040,
-        "unit": "g",
-        "label": "2040 g",
-        "multipack": 24
-      },
-      "aliases": [
-        "Approfittane KITEKAT ora Cibo per gatti “La simpatica canaglia”"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 7.99,
-      "maxPrice": 7.99
-    },
-    {
       "id": "approfittane mellin ora merenda 100 frutta|90g",
       "canonicalName": "approfittane mellin ora merenda 100 frutta",
       "canonicalKey": "approfittane mellin ora merenda 100 frutta|90g",
@@ -1885,26 +1865,6 @@
       "offersCount": 1,
       "minPrice": 3.99,
       "maxPrice": 3.99
-    },
-    {
-      "id": "approfittane pellini ora top caffe 100 arabica|250g",
-      "canonicalName": "approfittane pellini ora top caffe 100 arabica",
-      "canonicalKey": "approfittane pellini ora top caffe 100 arabica|250g",
-      "quantity": {
-        "value": 250,
-        "unit": "g",
-        "label": "250 g",
-        "multipack": null
-      },
-      "aliases": [
-        "Approfittane PELLINI ora Top Caffè 100% arabica"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 4.99,
-      "maxPrice": 4.99
     },
     {
       "id": "approfittane plasmon ora omogeneizzato manzo|240g",
@@ -4278,12 +4238,12 @@
       "maxPrice": 1.39
     },
     {
-      "id": "costa oro grezzo olio extravergine oliva 100 italiano approfittane",
-      "canonicalName": "costa oro grezzo olio extravergine oliva 100 italiano approfittane",
-      "canonicalKey": "costa oro grezzo olio extravergine oliva 100 italiano approfittane",
+      "id": "costa oro grezzo olio extravergine oliva 100 italiano",
+      "canonicalName": "costa oro grezzo olio extravergine oliva 100 italiano",
+      "canonicalKey": "costa oro grezzo olio extravergine oliva 100 italiano",
       "quantity": null,
       "aliases": [
-        "COSTA D’ORO “Il Grezzo” olio extravergine di oliva 100% italiano Approfittane"
+        "COSTA D’ORO “Il Grezzo” olio extravergine di oliva 100% italiano"
       ],
       "stores": [
         "Lidl"
@@ -16390,44 +16350,9 @@
       "maxPrice": 5.59
     },
     {
-      "id": "pedigree snack cani|77g",
-      "canonicalName": "pedigree snack cani",
-      "canonicalKey": "pedigree snack cani|77g",
-      "quantity": {
-        "value": 77,
-        "unit": "g",
-        "label": "77 g",
-        "multipack": null
-      },
-      "aliases": [
-        "PEDIGREE Snack per cani"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 1.19,
-      "maxPrice": 1.19
-    },
-    {
-      "id": "pellini approfittane vivace ora",
-      "canonicalName": "pellini approfittane vivace ora",
-      "canonicalKey": "pellini approfittane vivace ora",
-      "quantity": null,
-      "aliases": [
-        "PELLINI Approfittane Vivace ora"
-      ],
-      "stores": [
-        "Lidl"
-      ],
-      "offersCount": 1,
-      "minPrice": 12.99,
-      "maxPrice": 12.99
-    },
-    {
-      "id": "pellini espresso approfittane superiore ora tradizionale|750g",
-      "canonicalName": "pellini espresso approfittane superiore ora tradizionale",
-      "canonicalKey": "pellini espresso approfittane superiore ora tradizionale|750g",
+      "id": "pellini approfittane espresso ora superiore tradizionale|750g",
+      "canonicalName": "pellini approfittane espresso ora superiore tradizionale",
+      "canonicalKey": "pellini approfittane espresso ora superiore tradizionale|750g",
       "quantity": {
         "value": 750,
         "unit": "g",
@@ -16435,7 +16360,7 @@
         "multipack": 3
       },
       "aliases": [
-        "PELLINI Espresso Approfittane Superiore ora Tradizionale"
+        "PELLINI Approfittane Espresso ora Superiore Tradizionale"
       ],
       "stores": [
         "Lidl"
@@ -16443,6 +16368,41 @@
       "offersCount": 1,
       "minPrice": 8.49,
       "maxPrice": 8.49
+    },
+    {
+      "id": "pellini top caffe 100 arabica|250g",
+      "canonicalName": "pellini top caffe 100 arabica",
+      "canonicalKey": "pellini top caffe 100 arabica|250g",
+      "quantity": {
+        "value": 250,
+        "unit": "g",
+        "label": "250 g",
+        "multipack": null
+      },
+      "aliases": [
+        "PELLINI Top Caffè 100% arabica"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 4.99,
+      "maxPrice": 4.99
+    },
+    {
+      "id": "pellini vivace tradizionale crema intensa caffe grani",
+      "canonicalName": "pellini vivace tradizionale crema intensa caffe grani",
+      "canonicalKey": "pellini vivace tradizionale crema intensa caffe grani",
+      "quantity": null,
+      "aliases": [
+        "PELLINI Vivace Tradizionale crema intensa caffè grani"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 12.99,
+      "maxPrice": 12.99
     },
     {
       "id": "peperoni misti|500g",
@@ -20404,8 +20364,8 @@
         "Lidl"
       ],
       "offersCount": 1,
-      "minPrice": 2.99,
-      "maxPrice": 2.99
+      "minPrice": 2.49,
+      "maxPrice": 2.49
     },
     {
       "id": "strada mini toast mozzarella prosciutto cotto|180g",
