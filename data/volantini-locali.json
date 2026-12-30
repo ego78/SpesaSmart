@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:31:15.859Z",
+  "generatedAt": "2026-12-30T12:49:36.516Z",
   "familyCode": "FAMIGLIA-EGO78",
   "stores": [
     {
@@ -19,8 +19,8 @@
       "offerScope": "",
       "promotionId": "",
       "offersCount": 213,
-      "lastCheckedAt": "2026-12-29T13:31:15.859Z",
-      "lastSuccessfulUpdateAt": "2026-12-29T13:31:15.859Z"
+      "lastCheckedAt": "2026-12-30T12:49:36.515Z",
+      "lastSuccessfulUpdateAt": "2026-12-30T12:49:36.515Z"
     },
     {
       "familyCode": "FAMIGLIA-EGO78",
@@ -39,7 +39,7 @@
       "offerScope": "",
       "promotionId": "",
       "offersCount": 0,
-      "lastCheckedAt": "2026-12-29T13:31:15.859Z",
+      "lastCheckedAt": "2026-12-30T12:49:36.515Z",
       "lastSuccessfulUpdateAt": null
     },
     {
@@ -58,9 +58,9 @@
       "flyerUrl": "https://www.lidl.it/l/it/volantini/i",
       "offerScope": "national-chain",
       "promotionId": "",
-      "offersCount": 785,
-      "lastCheckedAt": "2026-12-29T13:31:15.859Z",
-      "lastSuccessfulUpdateAt": "2026-12-29T13:31:15.859Z"
+      "offersCount": 786,
+      "lastCheckedAt": "2026-12-30T12:49:36.515Z",
+      "lastSuccessfulUpdateAt": "2026-12-30T12:49:36.515Z"
     }
   ]
 }

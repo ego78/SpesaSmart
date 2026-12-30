@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:31:15.832Z",
+  "generatedAt": "2026-12-30T12:49:36.504Z",
   "items": [
     {
       "id": "04 rispetto 2025|500g",
@@ -14104,6 +14104,21 @@
       "offersCount": 1,
       "minPrice": 2.49,
       "maxPrice": 2.49
+    },
+    {
+      "id": "shaker cm pinza ghiaccio pestello legno coperchio utilizzabile come misurino lidl plus",
+      "canonicalName": "shaker cm pinza ghiaccio pestello legno coperchio utilizzabile come misurino lidl plus",
+      "canonicalKey": "shaker cm pinza ghiaccio pestello legno coperchio utilizzabile come misurino lidl plus",
+      "quantity": null,
+      "aliases": [
+        "Shaker: 9 x 23,5 cm; Pinza per ghiaccio: 2,5 x 19 cm Pestello in legno: 2,5 x 20 cm Coperchio utilizzabile come misurino Con Lidl Plus"
+      ],
+      "stores": [
+        "Lidl"
+      ],
+      "offersCount": 1,
+      "minPrice": 11.99,
+      "maxPrice": 11.99
     },
     {
       "id": "shampoo head shoulders|500ml",
