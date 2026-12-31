@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:49:36.504Z",
+  "generatedAt": "2026-12-31T13:04:00.657Z",
   "items": [
     {
       "id": "04 rispetto 2025|500g",
@@ -13751,9 +13751,9 @@
       "maxPrice": 2.99
     },
     {
-      "id": "salumeo cotechino modena igp|500g",
-      "canonicalName": "salumeo cotechino modena igp",
-      "canonicalKey": "salumeo cotechino modena igp|500g",
+      "id": "salumiere cotechino modena igp|500g",
+      "canonicalName": "salumiere cotechino modena igp",
+      "canonicalKey": "salumiere cotechino modena igp|500g",
       "quantity": {
         "value": 500,
         "unit": "g",
@@ -13761,7 +13761,7 @@
         "multipack": null
       },
       "aliases": [
-        "SALUMEO Cotechino Modena IGP"
+        "DAL SALUMIERE Cotechino Modena IGP"
       ],
       "stores": [
         "Lidl"
