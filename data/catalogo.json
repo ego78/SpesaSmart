@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:04:00.657Z",
+  "generatedAt": "2027-01-01T13:39:12.797Z",
   "items": [
     {
       "id": "04 rispetto 2025|500g",
@@ -1217,12 +1217,12 @@
       "maxPrice": 0.99
     },
     {
-      "id": "approfittane ora barilla spaghetti",
-      "canonicalName": "approfittane ora barilla spaghetti",
-      "canonicalKey": "approfittane ora barilla spaghetti",
+      "id": "approfittane ora barilla pasta spaghetti",
+      "canonicalName": "approfittane ora barilla pasta spaghetti",
+      "canonicalKey": "approfittane ora barilla pasta spaghetti",
       "quantity": null,
       "aliases": [
-        "Approfittane ora BARILLA Spaghetti"
+        "Approfittane ora BARILLA Pasta Spaghetti"
       ],
       "stores": [
         "Lidl"
